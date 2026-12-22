@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milli takımın 635 maçı</title>
+<meta name="description" content="Türkiye A Milli Takımı'nın 1923-2024 arasındaki 635 maçının Python ve SQL ile analizi.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%23d4202a' d='M2 2h3v6H2zM7 5h3v3H7z'/><path fill='%235b7083' d='M11 8h3v6h-3z'/></svg>">
+</head>
+<body>
+<header>
+  <h1>Milli takımın 635 maçı, tek şeritte</h1>
+  <p>Her çizgi bir maç. Yukarı galibiyet, aşağı mağlubiyet; çizgi ne kadar uzunsa gol farkı o kadar büyük. Bir maça dokun, sonucunu gör.</p>
+  <canvas id="serit" tabindex="0" role="slider" aria-label="Maç seç"></canvas>
+  <div class="yillar" id="yillar" aria-hidden="true"></div>
+  <p id="okuma" class="okuma"></p>
+</header>
+
+<div id="mini"><div class="mini-ust"><span id="vurgu" aria-live="polite"></span><button id="temizle" type="button" hidden>Tümünü göster</button></div><canvas aria-hidden="true"></canvas></div>
+
+<main>
+<section id="ic-saha">
+  <div class="soz"><h2>İç saha avantajı yıllar içinde azaldı mı?</h2><p id="ic-soru"></p><div id="ic-cevap" hidden></div></div>
+  <div class="cizim">
+    <form id="tahmin">
+      <label for="kaydir">Tahminin</label>
+      <output id="tahmin-sayi" for="kaydir"></output>
+      <input id="kaydir" type="range" min="0" max="40" value="20">
+      <button type="submit">Cevabı göster</button>
+    </form>
+    <div id="ic-sonuc" hidden><p id="ic-karsilastirma" class="vurgulu" tabindex="-1"></p><div id="g-ic"></div><div data-sql="ic"></div></div>
+  </div>
+</section>
+
+<section id="hocalar">
+  <div class="soz"><h2>Rakibin gücünü hesaba katınca hoca sıralaması nasıl değişiyor?</h2><div id="hoca-cevap"></div></div>
+  <div class="cizim"><div id="g-hoca"></div><div data-sql="hoca"></div></div>
+</section>
+
+<section id="rakipler">
+  <div class="soz"><h2>Hangi rakiplere karşı beklenenden iyi veya kötüyüz?</h2><div id="rakip-cevap"></div></div>
+  <div class="cizim"><div id="g-rakip"></div><button id="rakip-hepsi" type="button" class="yazi-dugme"></button><div data-sql="rakip"></div></div>
+</section>
+
+<section id="donemler">
+  <div class="soz"><h2>En iyi ve en kötü dönemlerimiz hangileri?</h2><div id="donem-cevap"></div></div>
+  <div class="cizim"><div id="g-donem"></div><p id="donem-okuma" class="okuma"></p><div data-sql="donem"></div></div>
+</section>
+
+<section id="ilk-calisma">
+  <div class="soz"><h2>Her şey bir Excel dosyasıyla başladı</h2><p>Bu projenin ilk hâli, ekip olarak Excel pivot tablolarıyla yaptığımız bir çalışmaydı. O tabloları SQL ile yeniden kurdum.</p><p id="ilk-not"></p></div>
+  <div class="cizim"><div class="secenekler" id="ilk-secim" role="group" aria-label="Tablo seç"></div><div id="g-ilk"></div><div id="ilk-sql"></div></div>
+</section>
+
+<section id="ara" class="tek">
+  <h2>Maç ara</h2><div id="arama"></div>
+</section>
+
+<section id="yontem" class="tek">
+  <h2>Yöntem ve sınırlar</h2>
+  <dl id="yontem-liste"></dl>
+</section>
+</main>
+<footer><p>Veri: <a href="https://github.com/eren123H/Veri-Analizi">ilk çalışmanın Excel dosyası</a>, 26 Ekim 1923 – 14 Ekim 2024. TFF’nin resmî sitesi değildir.</p></footer>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

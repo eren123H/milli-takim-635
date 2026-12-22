@@ -1,0 +1,636 @@
+mac_id,tarih,rakip,konfederasyon,turnuva,turkiye_gol,rakip_gol,saha,ulke,sehir,hoca,turkiye_fifa,rakip_fifa,sonuc,puan
+1,1923-10-26,Romanya,UEFA,Özel Maç,2,2,İç Saha,Türkiye,İstanbul,Ali Sami Yen,,,B,1
+2,1924-05-25,Çekoslovakya,UEFA,Olimpiyat Maçları,2,5,Şampiyona Ülkesi,Fransa,Paris,Billy Hunter,,,M,0
+3,1924-06-17,Finlandiya,UEFA,Özel Maç,4,2,Dış Saha,Finlandiya,Helsinki,Billy Hunter,,,G,3
+4,1924-06-19,Estonya,UEFA,Özel Maç,4,1,Dış Saha,İspanya,Tallinn,Billy Hunter,,,G,3
+5,1924-06-22,Letonya,UEFA,Özel Maç,3,1,Dış Saha,Letonya,Riga,Billy Hunter,,,G,3
+6,1924-06-29,Polonya,UEFA,Özel Maç,0,2,Dış Saha,Polonya,Łódź,Billy Hunter,,,M,0
+7,1924-11-16,Sovyetler Birliği,UEFA,Özel Maç,0,3,Dış Saha,Sovyetler Birliği,Moskova,Billy Hunter,,,M,0
+8,1925-04-10,Bulgaristan,UEFA,Özel Maç,2,1,İç Saha,Türkiye,İstanbul,Billy Hunter,,,G,3
+9,1925-05-01,Romanya,UEFA,Özel Maç,2,1,Dış Saha,Romanya,Bükreş,Billy Hunter,,,G,3
+10,1925-05-15,Sovyetler Birliği,UEFA,Özel Maç,1,2,İç Saha,Türkiye,Ankara,Billy Hunter,,,M,0
+11,1925-10-02,Polonya,UEFA,Özel Maç,1,2,İç Saha,Türkiye,İstanbul,Billy Hunter,,,M,0
+12,1926-05-07,Romanya,UEFA,Özel Maç,1,3,İç Saha,Türkiye,İstanbul,Billy Hunter,,,M,0
+13,1926-09-12,Polonya,UEFA,Özel Maç,1,6,Dış Saha,Polonya,Lemberg,Billy Hunter,,,M,0
+14,1927-07-17,Bulgaristan,UEFA,Özel Maç,3,3,Dış Saha,Bulgaristan,Sofya,Toth Bella,,,B,1
+15,1927-10-14,Bulgaristan,UEFA,Özel Maç,3,1,İç Saha,Türkiye,İstanbul,Toth Bella,,,G,3
+16,1928-04-08,Yugoslavya,UEFA,Özel Maç,1,2,Dış Saha,Yugoslavya,Zagreb,Toth Bella,,,M,0
+17,1928-04-15,Romanya,UEFA,Özel Maç,2,4,Dış Saha,Romanya,Arad,Toth Bella,,,M,0
+18,1928-05-28,Mısır,CAF,Olimpiyat Maçları,1,7,Şampiyona Ülkesi,Hollanda,Amsterdam,Toth Bella,,,M,0
+19,1931-09-27,Bulgaristan,UEFA,Balkan Kupası,1,5,Dış Saha,Bulgaristan,Sofya,Toth Bella,,,M,0
+20,1931-10-02,Yugoslavya,UEFA,Balkan Kupası,2,0,Dış Saha,Bulgaristan,Sofya,Toth Bella,,,G,3
+21,1932-04-17,Macaristan,UEFA,Özel Maç,1,2,İç Saha,Türkiye,İstanbul,Toth Bella,,,M,0
+22,1932-04-22,Macaristan,UEFA,Özel Maç,1,4,İç Saha,Türkiye,İstanbul,Billy Hunter,,,M,0
+23,1932-11-04,Bulgaristan,UEFA,Özel Maç,2,3,İç Saha,Türkiye,İstanbul,Fred Pagnam,,,M,0
+24,1936-07-12,Yugoslavya,UEFA,Özel Maç,3,3,İç Saha,Türkiye,İstanbul,James Elliot Donnelly,,,B,1
+25,1936-08-03,Norveç,UEFA,Olimpiyat Maçları,0,4,Şampiyona Ülkesi,Almanya,Berlin,James Elliot Donnelly,,,M,0
+26,1937-08-01,Yugoslavya,UEFA,Özel Maç,1,3,Dış Saha,Yugoslavya,Belgrad,James Elliot Donnelly,,,M,0
+27,1948-04-23,Yunanistan,UEFA,Özel Maç,3,1,Dış Saha,Yunanistan,Atina,Ignace Molnar,,,G,3
+28,1948-05-30,Avusturya,UEFA,Özel Maç,0,1,Dış Saha,Türkiye,İstanbul,Ignace Molnar,,,M,0
+29,1948-08-02,Çin,AFC,Olimpiyat Maçları,4,0,Şampiyona Ülkesi,İngiltere,Londra,Ulvi Yenal,,,G,3
+30,1948-08-05,Yugoslavya,UEFA,Olimpiyat Maçları,1,3,Şampiyona Ülkesi,İngiltere,Londra,Ulvi Yenal,,,M,0
+31,1948-11-28,Yunanistan,UEFA,Özel Maç,2,1,İç Saha,Türkiye,İstanbul,Peter Molloy,,,G,3
+32,1949-03-20,Avusturya,UEFA,Özel Maç,0,1,Dış Saha,Avusturya,Viyana,Peter Molloy,,,M,0
+33,1949-05-13,Mısır,CAF,Akdeniz Oyunları,3,2,Şampiyona Ülkesi,Yunanistan,Atina,Peter Molloy,,,G,3
+34,1949-05-15,Yunanistan,UEFA,Akdeniz Oyunları,2,1,Şampiyona Ülkesi,Yunanistan,Atina,Peter Molloy,,,G,3
+35,1949-05-20,İtalya,UEFA,Akdeniz Oyunları,2,3,Şampiyona Ülkesi,Yunanistan,Atina,Peter Molloy,,,M,0
+36,1949-11-20,Suriye,AFC,Dünya Kupası Elemeleri,7,0,İç Saha,Türkiye,İstanbul,Cihat Arman,,,G,3
+37,1950-05-28,İran,AFC,Özel Maç,6,1,İç Saha,Türkiye,İstanbul,Rebii Erkal,,,G,3
+38,1950-10-28,İsrail,UEFA,Özel Maç,1,5,Dış Saha,İsrail,Tel Aviv,Rebii Erkal,,,M,0
+39,1950-12-03,İsrail,UEFA,Özel Maç,3,2,İç Saha,Türkiye,İstanbul,Rebii Erkal,,,G,3
+40,1951-06-10,İsveç,UEFA,Özel Maç,1,3,Dış Saha,İsveç,Stockholm,Rebii Erkal,,,M,0
+41,1951-06-17,Almanya,UEFA,Özel Maç,2,1,Dış Saha,Almanya,Berlin,Rebii Erkal,,,G,3
+42,1951-11-14,İsveç,UEFA,Özel Maç,1,0,İç Saha,Türkiye,İstanbul,Rebii Erkal,,,G,3
+43,1951-11-21,Almanya,UEFA,Özel Maç,0,2,İç Saha,Türkiye,İstanbul,Rebii Erkal,,,M,0
+44,1952-06-01,İsviçre,UEFA,Özel Maç,1,5,İç Saha,Türkiye,Ankara,Sandro Puppo,,,M,0
+45,1952-06-08,İspanya,UEFA,Özel Maç,0,0,İç Saha,Türkiye,İstanbul,Sandro Puppo,,,B,1
+46,1953-05-25,İsviçre,UEFA,Özel Maç,2,1,İç Saha,İsviçre,Bern,Sandro Puppo,,,G,3
+47,1953-06-05,Yugoslavya,UEFA,Özel Maç,2,2,İç Saha,Türkiye,İstanbul,Sandro Puppo,,,B,1
+48,1953-12-11,İtalya,UEFA,Akdeniz Oyunları,0,1,Şampiyona Ülkesi,Türkiye,İstanbul,Sandro Puppo,,,M,0
+49,1954-01-06,İspanya,UEFA,Dünya Kupası Elemeleri,1,4,Dış Saha,İspanya,Madrid,Sandro Puppo,,,M,0
+50,1954-03-14,İspanya,UEFA,Dünya Kupası Elemeleri,1,0,İç Saha,Türkiye,İstanbul,Sandro Puppo,,,G,3
+51,1954-03-17,İspanya,UEFA,Dünya Kupası Elemeleri,2,2,Dış Saha,İtalya,Roma,Sandro Puppo,,,B,1
+52,1954-06-17,Almanya,UEFA,Dünya Şampiyonası Finalleri,1,4,Şampiyona Ülkesi,İsviçre,Bern,Sandro Puppo,,,M,0
+53,1954-06-20,Güney Kore,AFC,Dünya Şampiyonası Finalleri,7,0,Şampiyona Ülkesi,İsviçre,Cenevre,Sandro Puppo,,,G,3
+54,1954-06-23,Almanya,UEFA,Dünya Şampiyonası Finalleri,2,7,Şampiyona Ülkesi,İsviçre,Zürih,Sandro Puppo,,,M,0
+55,1954-10-17,Yugoslavya,UEFA,Özel Maç,1,5,İç Saha,Yugoslavya,Saraybosna,Gündüz Kılıç,,,M,0
+56,1955-04-03,Fransa,UEFA,Akdeniz Oyunları,0,0,Şampiyona Ülkesi,Türkiye,İstanbul,Zarko Mihajloviç,,,B,1
+57,1955-06-26,İtalya,UEFA,Akdeniz Oyunları,1,1,Şampiyona Ülkesi,Portekiz,Valmoura,Zarko Mihajloviç,,,B,1
+58,1955-12-18,Portekiz,UEFA,Özel Maç,3,1,İç Saha,Türkiye,İstanbul,Giovanni Varglien,,,G,3
+59,1955-12-25,Fransa,UEFA,Akdeniz Oyunları,1,3,Şampiyona Ülkesi,Fransa,Paris,Giovanni Varglien,,,M,0
+60,1956-02-19,Macaristan,UEFA,Özel Maç,3,1,İç Saha,Türkiye,İstanbul,Eşfak Aykaç,,,G,3
+61,1956-03-25,Portekiz,UEFA,Özel Maç,1,3,Dış Saha,Polonya,Lizbon,Eşfak Aykaç,,,M,0
+62,1956-05-01,Brezilya,CONMEBOL,Özel Maç,0,1,Dış Saha,Türkiye,İstanbul,Eşfak Aykaç,,,M,0
+63,1956-11-16,Polonya,UEFA,Özel Maç,1,1,Dış Saha,Türkiye,İstanbul,Eşfak Aykaç,,,B,1
+64,1956-11-25,Çekoslovakya,UEFA,Özel Maç,1,1,Dış Saha,Çekoslovakya,Prag,Eşfak Aykaç,,,B,1
+65,1957-04-05,Mısır,CAF,Akdeniz Oyunları,4,0,Şampiyona Ülkesi,Mısır,Kahire,Eşfak Aykaç,,,G,3
+66,1957-05-19,Polonya,UEFA,Özel Maç,1,0,Dış Saha,Polonya,Varşova,Eşfak Aykaç,,,G,3
+67,1957-10-06,İspanya,UEFA,Özel Maç,0,3,Dış Saha,İspanya,Madrid,Eşfak Aykaç,,,M,0
+68,1957-12-08,Belçika,UEFA,Özel Maç,1,1,İç Saha,Türkiye,Ankara,Eşfak Aykaç,,,B,1
+69,1958-05-04,Hollanda,UEFA,Özel Maç,2,1,Dış Saha,Hollanda,Amsterdam,Leandro Remondini,,,G,3
+70,1958-10-26,Belçika,UEFA,Özel Maç,1,1,Dış Saha,Belçika,Brüksel,Leandro Remondini,,,B,1
+71,1958-11-02,Romanya,UEFA,Avrupa Şampiyonası Elemeleri,0,3,Dış Saha,Romanya,Bükreş,Leandro Remondini,,,M,0
+72,1958-12-07,Bulgaristan,UEFA,Özel Maç,0,0,İç Saha,Türkiye,Ankara,Leandro Remondini,,,B,1
+73,1958-12-18,Çekoslovakya,UEFA,Özel Maç,1,0,İç Saha,Türkiye,İstanbul,Leandro Remondini,,,G,3
+74,1959-04-26,Romanya,UEFA,Avrupa Şampiyonası Elemeleri,2,0,İç Saha,Türkiye,İstanbul,Leandro Remondini,,,G,3
+75,1959-05-10,Hollanda,UEFA,Özel Maç,0,0,İç Saha,Türkiye,İstanbul,Leandro Remondini,,,B,1
+76,1960-06-08,İskoçya,UEFA,Özel Maç,4,2,İç Saha,Türkiye,Ankara,Ignace Molnar,,,G,3
+77,1960-11-27,Bulgaristan,UEFA,Özel Maç,1,2,Dış Saha,Bulgaristan,Sofya,Sandro Puppo,,,M,0
+78,1961-05-14,Romanya,UEFA,Özel Maç,0,1,İç Saha,Türkiye,Ankara,Sandro Puppo,,,M,0
+79,1961-06-01,Norveç,UEFA,Dünya Kupası Elemeleri,1,0,Dış Saha,Norveç,Oslo,Sandro Puppo,,,G,3
+80,1961-06-18,Sovyetler Birliği,UEFA,Dünya Kupası Elemeleri,0,1,Dış Saha,Sovyetler Birliği,Moskova,Sandro Puppo,,,M,0
+81,1961-10-08,Romanya,UEFA,Özel Maç,0,4,Dış Saha,Romanya,Bükreş,Sandro Puppo,,,M,0
+82,1961-10-18,Güney Kore,AFC,Özel Maç,1,0,İç Saha,Türkiye,Ankara,Sandro Puppo,,,G,3
+83,1961-10-29,Norveç,UEFA,Dünya Kupası Elemeleri,2,1,İç Saha,Türkiye,İstanbul,Sandro Puppo,,,G,3
+84,1961-11-12,Sovyetler Birliği,UEFA,Dünya Kupası Elemeleri,1,2,İç Saha,Türkiye,İstanbul,Sandro Puppo,,,M,0
+85,1962-04-29,Macaristan,UEFA,Özel Maç,1,2,Dış Saha,Macaristan,Budapeşte,Sandro Puppo,,,M,0
+86,1962-05-16,İsrail,UEFA,Özel Maç,1,0,İç Saha,Türkiye,İstanbul,Sandro Puppo,,,G,3
+87,1962-10-10,Etiyopya,CAF,Özel Maç,3,0,İç Saha,Türkiye,Ankara,Şeref Görkey,,,G,3
+88,1962-11-25,İsrail,UEFA,Özel Maç,2,0,Dış Saha,İsrail,Tel Aviv,Ljubisa Spajiç,,,G,3
+89,1962-12-02,İtalya,UEFA,Avrupa Şampiyonası Elemeleri,0,6,Dış Saha,İtalya,Bologna,Ljubisa Spajiç,,,M,0
+90,1962-12-12,Danimarka,UEFA,Özel Maç,1,1,İç Saha,Türkiye,İstanbul,Ljubisa Spajiç,,,B,1
+91,1962-12-16,Etiyopya,CAF,Özel Maç,0,0,Dış Saha,Etiyopya,Addis Ababa,Ljubisa Spajiç,,,B,1
+92,1963-03-27,İtalya,UEFA,Avrupa Şampiyonası Elemeleri,0,1,İç Saha,Türkiye,İstanbul,Bülent Eken,,,M,0
+93,1963-09-22,Polonya,UEFA,Özel Maç,0,0,Dış Saha,Polonya,Poznań,Bülent Eken,,,B,1
+94,1963-09-28,Almanya,UEFA,Özel Maç,0,3,Dış Saha,Almanya,Frankfurt,Bülent Eken,,,M,0
+95,1963-10-09,Romanya,UEFA,Özel Maç,0,0,İç Saha,Türkiye,Ankara,Bülent Eken,,,B,1
+96,1964-09-27,Polonya,UEFA,Özel Maç,2,3,İç Saha,Türkiye,İstanbul,Cihat Arman,,,M,0
+97,1964-11-01,Tunus,CAF,Özel Maç,4,1,İç Saha,Türkiye,Ankara,Cihat Arman,,,G,3
+98,1964-12-20,Bulgaristan,UEFA,Özel Maç,0,0,İç Saha,Türkiye,İstanbul,Sandro Puppo,,,B,1
+99,1965-01-24,Portekiz,UEFA,Dünya Kupası Elemeleri,1,5,Dış Saha,Polonya,Lizbon,Sandro Puppo,,,M,0
+100,1965-04-19,Portekiz,UEFA,Dünya Kupası Elemeleri,0,1,İç Saha,Türkiye,Ankara,Sandro Puppo,,,M,0
+101,1965-05-02,Romanya,UEFA,Dünya Kupası Elemeleri,0,3,Dış Saha,Romanya,Bükreş,Sandro Puppo,,,M,0
+102,1965-05-09,Bulgaristan,UEFA,Özel Maç,1,4,Dış Saha,Bulgaristan,Sofya,Sandro Puppo,,,M,0
+103,1965-07-21,Pakistan,AFC,RCD Kupası,3,1,Dış Saha,İran,Tahran,Doğan Andaç,,,G,3
+104,1965-07-25,İran,AFC,RCD Kupası,0,0,Dış Saha,İran,Amediye,Doğan Andaç,,,B,1
+105,1965-10-09,Çekoslovakya,UEFA,Dünya Kupası Elemeleri,0,6,İç Saha,Türkiye,İstanbul,Sandro Puppo,,,M,0
+106,1965-10-23,Romanya,UEFA,Dünya Kupası Elemeleri,2,1,İç Saha,Türkiye,Ankara,Sandro Puppo,,,G,3
+107,1965-11-21,Çekoslovakya,UEFA,Dünya Kupası Elemeleri,1,3,Dış Saha,Çekoslovakya,Brno,Sandro Puppo,,,M,0
+108,1966-03-16,İran,AFC,RCD Kupası,0,0,Dış Saha,İran,Tahran,Sandro Puppo,,,B,1
+109,1966-05-30,Danimarka,UEFA,Özel Maç,0,0,Dış Saha,Danimarka,Kopenhag,Sandro Puppo,,,B,1
+110,1966-10-12,Almanya,UEFA,Özel Maç,0,2,İç Saha,Türkiye,Ankara,Adnan Süvari,,,M,0
+111,1966-10-16,Sovyetler Birliği,UEFA,Özel Maç,2,0,Dış Saha,Sovyetler Birliği,Moskova,Adnan Süvari,,,G,3
+112,1966-11-16,İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,1,2,Dış Saha,İrlanda,Dublin,Adnan Süvari,,,M,0
+113,1967-01-22,Tunus,CAF,Özel Maç,0,0,Dış Saha,Tunus,Tunus,Adnan Süvari,,,B,1
+114,1967-02-01,İspanya,UEFA,Avrupa Şampiyonası Elemeleri,0,0,İç Saha,Türkiye,Ankara,Adnan Süvari,,,B,1
+115,1967-02-22,İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,2,1,İç Saha,Türkiye,Ankara,Adnan Süvari,,,G,3
+116,1967-05-31,İspanya,UEFA,Avrupa Şampiyonası Elemeleri,0,2,Dış Saha,İspanya,Bilbao,Adnan Süvari,,,M,0
+117,1967-06-18,Çekoslovakya,UEFA,Avrupa Şampiyonası Elemeleri,0,3,Dış Saha,Çekoslovakya,Bratislava,Adnan Süvari,,,M,0
+118,1967-11-15,Çekoslovakya,UEFA,Avrupa Şampiyonası Elemeleri,0,0,İç Saha,Türkiye,Ankara,Adnan Süvari,,,B,1
+119,1967-11-26,İran,AFC,RCD Kupası,1,0,Dış Saha,Pakistan,Dakka,Adnan Süvari,,,G,3
+120,1967-11-28,Pakistan,AFC,RCD Kupası,7,4,Dış Saha,Pakistan,Dakka,Adnan Süvari,,,G,3
+121,1968-03-13,Tunus,CAF,Özel Maç,0,0,İç Saha,Türkiye,İzmir,Adnan Süvari,,,B,1
+122,1968-04-24,Polonya,UEFA,Özel Maç,0,8,İç Saha,Polonya,Chorzów,Adnan Süvari,,,M,0
+123,1968-10-09,Bulgaristan,UEFA,Özel Maç,0,2,İç Saha,Türkiye,İstanbul,Adnan Süvari,,,M,0
+124,1968-10-23,Kuzey İrlanda,UEFA,Dünya Kupası Elemeleri,1,4,Dış Saha,Kuzey İrlanda,Belfast,Adnan Süvari,,,M,0
+125,1968-12-11,Kuzey İrlanda,UEFA,Dünya Kupası Elemeleri,0,3,İç Saha,Türkiye,İstanbul,Adnan Süvari,,,M,0
+126,1969-01-17,Suudi Arabistan,AFC,Özel Maç,2,1,Dış Saha,Suudi Arabistan,Riyad,Şükrü Mustafa Gülesin,,,G,3
+127,1969-04-30,Polonya,UEFA,Özel Maç,1,3,İç Saha,Türkiye,Ankara,Abdullah Gegic,,,M,0
+128,1969-09-14,Pakistan,AFC,RCD Kupası,4,2,İç Saha,Türkiye,Ankara,Abdullah Gegic,,,G,3
+129,1969-09-17,İran,AFC,RCD Kupası,4,0,İç Saha,Türkiye,Ankara,Abdullah Gegic,,,G,3
+130,1969-09-24,İsviçre,UEFA,Özel Maç,3,0,İç Saha,Türkiye,İstanbul,Abdullah Gegic,,,G,3
+131,1969-10-15,Sovyetler Birliği,UEFA,Dünya Kupası Elemeleri,0,3,Dış Saha,Sovyetler Birliği,Kiev,Abdullah Gegic,,,M,0
+132,1969-11-16,Sovyetler Birliği,UEFA,Dünya Kupası Elemeleri,1,3,İç Saha,Türkiye,İstanbul,Abdullah Gegic,,,M,0
+133,1970-10-17,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Almanya,Köln,Sabri Kiraz,,,B,1
+134,1970-12-13,Arnavutluk,UEFA,Avrupa Şampiyonası Elemeleri,2,1,İç Saha,Türkiye,İstanbul,Doğan Andaç,,,G,3
+135,1971-04-25,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,0,3,İç Saha,Türkiye,İstanbul,Cihat Arman,,,M,0
+136,1971-09-22,Polonya,UEFA,Avrupa Şampiyonası Elemeleri,1,5,Dış Saha,Polonya,Kraków,Cihat Arman,,,M,0
+137,1971-09-26,İsviçre,UEFA,Özel Maç,0,4,Dış Saha,İsviçre,Zürih,Cihat Arman,,,M,0
+138,1971-11-14,Arnavutluk,UEFA,Avrupa Şampiyonası Elemeleri,0,3,Dış Saha,Arnavutluk,Tiran,Cihat Arman,,,M,0
+139,1971-12-05,Polonya,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,İzmir,Doğan Andaç,,,G,3
+140,1972-04-12,Bulgaristan,UEFA,Özel Maç,2,4,Dış Saha,Bulgaristan,Sofya,Coşkun Özarı,,,M,0
+141,1972-10-04,Cezayir,CAF,Özel Maç,0,1,Dış Saha,Cezayir,Cezayir,Coşkun Özarı,,,M,0
+142,1972-10-22,Lüksemburg,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,Lüksemburg,Lüksemburg,Coşkun Özarı,,,M,0
+143,1972-12-10,Lüksemburg,UEFA,Dünya Kupası Elemeleri,3,0,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,G,3
+144,1973-01-13,İtalya,UEFA,Dünya Kupası Elemeleri,0,0,Dış Saha,İtalya,Napoli,Coşkun Özarı,,,B,1
+145,1973-02-14,Cezayir,CAF,Özel Maç,4,0,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,G,3
+146,1973-02-25,İtalya,UEFA,Dünya Kupası Elemeleri,0,1,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,M,0
+147,1973-04-18,Bulgaristan,UEFA,Balkan Kupası,5,2,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,G,3
+148,1973-05-09,İsviçre,UEFA,Dünya Kupası Elemeleri,0,0,Dış Saha,İsviçre,Basel,Coşkun Özarı,,,B,1
+149,1973-10-17,İspanya,UEFA,Özel Maç,0,0,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,B,1
+150,1973-11-18,İsviçre,UEFA,Dünya Kupası Elemeleri,2,0,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,G,3
+151,1974-01-18,Pakistan,AFC,RCD Kupası,2,2,Dış Saha,Pakistan,Karaçi,Coşkun Özarı,,,B,1
+152,1974-01-20,İran,AFC,RCD Kupası,1,0,Dış Saha,Pakistan,Karaçi,Coşkun Özarı,,,G,3
+153,1974-05-08,Bulgaristan,UEFA,Balkan Kupası,1,5,Dış Saha,Bulgaristan,Sofya,Coşkun Özarı,,,M,0
+154,1974-11-13,Avusturya,UEFA,Özel Maç,0,1,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,M,0
+155,1974-11-20,İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,1,1,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,B,1
+156,1974-12-01,İsviçre,UEFA,Avrupa Şampiyonası Elemeleri,2,1,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,G,3
+157,1975-03-19,Romanya,UEFA,Özel Maç,1,1,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,B,1
+158,1975-04-02,Sovyetler Birliği,UEFA,Avrupa Şampiyonası Elemeleri,0,3,Dış Saha,Sovyetler Birliği,Kiev,Coşkun Özarı,,,M,0
+159,1975-04-30,İsviçre,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,İsviçre,Zürih,Coşkun Özarı,,,B,1
+160,1975-10-12,Romanya,UEFA,Özel Maç,2,2,Dış Saha,Romanya,Bükreş,Coşkun Özarı,,,B,1
+161,1975-10-29,İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,0,4,Dış Saha,İrlanda,Dublin,Coşkun Özarı,,,M,0
+162,1975-11-23,Sovyetler Birliği,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,G,3
+163,1975-12-20,Almanya,UEFA,Özel Maç,0,5,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,M,0
+164,1976-02-08,Irak,AFC,Özel Maç,0,0,Dış Saha,Irak,Bağdat,Coşkun Özarı,,,B,1
+165,1976-08-25,Finlandiya,UEFA,Özel Maç,1,2,Dış Saha,Finlandiya,Helsinki,Coşkun Özarı,,,M,0
+166,1976-09-22,Bulgaristan,UEFA,Özel Maç,2,2,Dış Saha,Bulgaristan,Sofya,Coşkun Özarı,,,B,1
+167,1976-10-13,İrlanda,UEFA,Özel Maç,3,3,İç Saha,Türkiye,Ankara,Coşkun Özarı,,,B,1
+168,1976-10-31,Malta,UEFA,Dünya Kupası Elemeleri,4,0,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,G,3
+169,1976-11-17,Demokratik Almanya,UEFA,Dünya Kupası Elemeleri,1,1,Dış Saha,Demokratik Almanya,Dresden,Doğan Andaç,,,B,1
+170,1977-02-16,Bulgaristan,UEFA,Balkan Kupası,2,0,İç Saha,Türkiye,İstanbul,Metin Türel,,,G,3
+171,1977-03-23,Romanya,UEFA,Balkan Kupası,0,4,Dış Saha,Romanya,Bükreş,Metin Türel,,,M,0
+172,1977-04-06,Finlandiya,UEFA,Özel Maç,1,2,İç Saha,Türkiye,Ankara,Metin Türel,,,M,0
+173,1977-04-17,Avusturya,UEFA,Dünya Kupası Elemeleri,0,1,Dış Saha,Avusturya,Viyana,Metin Türel,,,M,0
+174,1977-09-07,Çekoslovakya,UEFA,Özel Maç,0,1,Dış Saha,Çekoslovakya,Bratislava,Metin Türel,,,M,0
+175,1977-09-21,Bulgaristan,UEFA,Balkan Kupası,1,3,Dış Saha,Bulgaristan,Sofya,Metin Türel,,,M,0
+176,1977-10-30,Avusturya,UEFA,Dünya Kupası Elemeleri,0,1,İç Saha,Türkiye,İzmir,Metin Türel,,,M,0
+177,1977-11-16,Demokratik Almanya,UEFA,Dünya Kupası Elemeleri,1,2,İç Saha,Türkiye,İzmir,Metin Türel,,,M,0
+178,1977-11-27,Malta,UEFA,Dünya Kupası Elemeleri,3,0,Dış Saha,Malta,Ta’ Qali,Metin Türel,,,G,3
+179,1978-03-22,Romanya,UEFA,Balkan Kupası,1,1,İç Saha,Türkiye,İstanbul,Metin Türel,,,B,1
+180,1978-04-05,İrlanda,UEFA,Özel Maç,2,4,Dış Saha,İrlanda,Dublin,Metin Türel,,,M,0
+181,1978-09-23,İtalya,UEFA,Özel Maç,0,1,Dış Saha,İtalya,Floransa,Metin Türel,,,M,0
+182,1978-10-05,Sovyetler Birliği,UEFA,Özel Maç,0,2,İç Saha,Türkiye,Ankara,Metin Türel,,,M,0
+183,1978-11-29,Galler,UEFA,Avrupa Şampiyonası Elemeleri,0,1,Dış Saha,Galler,Wrexham,Sabri Kiraz,,,M,0
+184,1979-02-28,Cezayir,CAF,Özel Maç,0,1,İç Saha,Türkiye,Bursa,Sabri Kiraz,,,M,0
+185,1979-03-18,Malta,UEFA,Avrupa Şampiyonası Elemeleri,2,1,İç Saha,Türkiye,İzmir,Sabri Kiraz,,,G,3
+186,1979-04-01,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,0,0,İç Saha,Türkiye,İzmir,Sabri Kiraz,,,B,1
+187,1979-10-28,Malta,UEFA,Avrupa Şampiyonası Elemeleri,2,1,Dış Saha,Malta,Gżira,Sabri Kiraz,,,G,3
+188,1979-11-21,Galler,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,İzmir,Sabri Kiraz,,,G,3
+189,1979-12-22,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,0,2,Dış Saha,Almanya,Gelsenkirchen,Sabri Kiraz,,,M,0
+190,1980-09-24,İzlanda,UEFA,Dünya Kupası Elemeleri,1,3,İç Saha,Türkiye,İzmir,Sabri Kiraz,,,M,0
+191,1980-10-01,Libya,CAF,Özel Maç,1,2,İç Saha,Türkiye,İzmir,Sabri Kiraz,,,M,0
+192,1980-10-03,Suudi Arabistan,AFC,Özel Maç,3,0,İç Saha,Türkiye,İzmir,Sabri Kiraz,,,G,3
+193,1980-10-05,Malezya,AFC,Özel Maç,3,0,İç Saha,Türkiye,İzmir,Sabri Kiraz,,,G,3
+194,1980-10-15,Galler,UEFA,Dünya Kupası Elemeleri,0,4,Dış Saha,Galler,Cardiff,Sabri Kiraz,,,M,0
+195,1980-12-03,Çekoslovakya,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,Çekoslovakya,Prag,Özkan Sümer,,,M,0
+196,1981-03-25,Galler,UEFA,Dünya Kupası Elemeleri,0,1,İç Saha,Türkiye,Ankara,Özkan Sümer,,,M,0
+197,1981-04-15,Çekoslovakya,UEFA,Dünya Kupası Elemeleri,0,3,İç Saha,Türkiye,İstanbul,Fethi Demircan,,,M,0
+198,1981-09-09,İzlanda,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,İzlanda,Reykjavík,Fethi Demircan,,,M,0
+199,1981-09-23,Sovyetler Birliği,UEFA,Dünya Kupası Elemeleri,0,4,Dış Saha,Sovyetler Birliği,Moskova,Fethi Demircan,,,M,0
+200,1981-10-07,Sovyetler Birliği,UEFA,Dünya Kupası Elemeleri,0,3,İç Saha,Türkiye,İzmir,Fethi Demircan,,,M,0
+201,1982-09-22,Macaristan,UEFA,Özel Maç,0,5,Dış Saha,Macaristan,Győr,Coşkun Özarı,,,M,0
+202,1982-10-27,Arnavutluk,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,G,3
+203,1982-11-17,Avusturya,UEFA,Avrupa Şampiyonası Elemeleri,0,4,Dış Saha,Avusturya,Viyana,Coşkun Özarı,,,M,0
+204,1982-12-22,Bulgaristan,UEFA,Özel Maç,0,1,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,M,0
+205,1983-01-29,Romanya,UEFA,Özel Maç,1,1,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,B,1
+206,1983-03-09,Romanya,UEFA,Özel Maç,1,3,Dış Saha,Romanya,Târgu Mureș,Coşkun Özarı,,,M,0
+207,1983-03-30,Kuzey İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,1,2,Dış Saha,Kuzey İrlanda,Belfast,Coşkun Özarı,,,M,0
+208,1983-04-23,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,0,3,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,M,0
+209,1983-05-11,Arnavutluk,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Arnavutluk,Tiran,Coşkun Özarı,,,B,1
+210,1983-10-12,Kuzey İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,Ankara,Coşkun Özarı,,,G,3
+211,1983-10-26,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,1,5,Dış Saha,Almanya,Batı Berlin,Coşkun Özarı,,,M,0
+212,1983-11-16,Avusturya,UEFA,Avrupa Şampiyonası Elemeleri,3,1,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,G,3
+213,1984-01-20,Mısır,CAF,Özel Maç,0,1,Dış Saha,Mısır,Kahire,Coşkun Özarı,,,M,0
+214,1984-01-22,Mısır,CAF,Özel Maç,1,0,Dış Saha,Mısır,Kahire,Coşkun Özarı,,,G,3
+215,1984-03-03,İtalya,UEFA,Özel Maç,1,2,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,M,0
+216,1984-03-11,Lüksemburg,UEFA,Özel Maç,3,1,Dış Saha,Lüksemburg,Esch,Coşkun Özarı,,,G,3
+217,1984-04-04,Macaristan,UEFA,Özel Maç,0,6,İç Saha,Türkiye,İstanbul,Coşkun Özarı,,,M,0
+218,1984-09-06,Sovyetler Birliği,UEFA,Özel Maç,2,1,İç Saha,Türkiye,İzmir,Candan Tarhan,,,G,3
+219,1984-09-26,Polonya,UEFA,Özel Maç,0,2,Dış Saha,Polonya,Słupsk,Candan Tarhan,,,M,0
+220,1984-10-16,Bulgaristan,UEFA,Özel Maç,0,0,İç Saha,Türkiye,İstanbul,Candan Tarhan,,,B,1
+221,1984-10-31,Finlandiya,UEFA,Dünya Kupası Elemeleri,1,2,İç Saha,Türkiye,Antalya,Candan Tarhan,,,M,0
+222,1984-11-14,İngiltere,UEFA,Dünya Kupası Elemeleri,0,8,İç Saha,Türkiye,İstanbul,Candan Tarhan,,,M,0
+223,1984-12-22,Lüksemburg,UEFA,Özel Maç,1,0,İç Saha,Türkiye,İstanbul,Yılmaz Gökdel,,,G,3
+224,1985-03-28,Arnavutluk,UEFA,Özel Maç,0,0,Dış Saha,Arnavutluk,Tiran,Yılmaz Gökdel,,,B,1
+225,1985-04-03,Romanya,UEFA,Dünya Kupası Elemeleri,0,3,Dış Saha,Romanya,Krayova,Yılmaz Gökdel,,,M,0
+226,1985-05-01,Kuzey İrlanda,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,Kuzey İrlanda,Belfast,Kalman Meszöly,,,M,0
+227,1985-08-28,İsviçre,UEFA,Özel Maç,0,0,Dış Saha,İsviçre,Bern,Kalman Meszöly,,,B,1
+228,1985-09-11,Kuzey İrlanda,UEFA,Dünya Kupası Elemeleri,0,0,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,B,1
+229,1985-09-25,Finlandiya,UEFA,Dünya Kupası Elemeleri,0,1,Dış Saha,Finlandiya,Tampere,Coşkun Özarı,,,M,0
+230,1985-10-16,İngiltere,UEFA,Dünya Kupası Elemeleri,0,5,Dış Saha,İngiltere,Londra,Coşkun Özarı,,,M,0
+231,1985-11-13,Romanya,UEFA,Dünya Kupası Elemeleri,1,3,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,M,0
+232,1985-12-11,Polonya,UEFA,Özel Maç,1,1,İç Saha,Türkiye,Adana,Coşkun Özarı,,,B,1
+233,1986-03-12,İsviçre,UEFA,Özel Maç,1,0,İç Saha,Türkiye,Adana,Coşkun Özarı,,,G,3
+234,1986-10-29,Yugoslavya,UEFA,Avrupa Şampiyonası Elemeleri,0,4,Dış Saha,Yugoslavya,Split,Coşkun Özarı,,,M,0
+235,1986-11-12,Kuzey İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,0,0,İç Saha,Türkiye,İzmir,Coşkun Özarı,,,B,1
+236,1987-03-04,Romanya,UEFA,Özel Maç,1,3,İç Saha,Türkiye,Ankara,Mustafa Denizli,,,M,0
+237,1987-03-25,Demokratik Almanya,UEFA,Özel Maç,3,1,İç Saha,Türkiye,İstanbul,Mustafa Denizli,,,G,3
+238,1987-04-29,İngiltere,UEFA,Avrupa Şampiyonası Elemeleri,0,0,İç Saha,Türkiye,İzmir,Mustafa Denizli,,,B,1
+239,1987-10-14,İngiltere,UEFA,Avrupa Şampiyonası Elemeleri,0,8,Dış Saha,İngiltere,Londra,Mustafa Denizli,,,M,0
+240,1987-11-11,Kuzey İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,0,1,Dış Saha,Kuzey İrlanda,Belfast,Mustafa Denizli,,,M,0
+241,1987-12-16,Yugoslavya,UEFA,Avrupa Şampiyonası Elemeleri,2,3,İç Saha,Türkiye,İzmir,Mustafa Denizli,,,M,0
+242,1988-03-16,Macaristan,UEFA,Özel Maç,0,1,Dış Saha,Macaristan,Budapeşte,Tınaz Tırpan,,,M,0
+243,1988-09-21,Yunanistan,UEFA,Özel Maç,3,1,İç Saha,Türkiye,İstanbul,Tınaz Tırpan,,,G,3
+244,1988-10-12,İzlanda,UEFA,Dünya Kupası Elemeleri,1,1,İç Saha,Türkiye,İstanbul,Tınaz Tırpan,,,B,1
+245,1988-11-02,Avusturya,UEFA,Dünya Kupası Elemeleri,2,3,Dış Saha,Avusturya,Viyana,Tınaz Tırpan,,,M,0
+246,1988-11-30,Demokratik Almanya,UEFA,Dünya Kupası Elemeleri,3,1,İç Saha,Türkiye,İstanbul,Tınaz Tırpan,,,G,3
+247,1989-03-29,Yunanistan,UEFA,Özel Maç,1,0,Dış Saha,Yunanistan,Atina,Tınaz Tırpan,,,G,3
+248,1989-04-12,Demokratik Almanya,UEFA,Dünya Kupası Elemeleri,2,0,Dış Saha,Demokratik Almanya,Magdeburg,Tınaz Tırpan,,,G,3
+249,1989-05-10,Sovyetler Birliği,UEFA,Dünya Kupası Elemeleri,0,1,İç Saha,Türkiye,İstanbul,Tınaz Tırpan,,,M,0
+250,1989-09-20,İzlanda,UEFA,Dünya Kupası Elemeleri,1,2,Dış Saha,İzlanda,Reykjavík,Tınaz Tırpan,,,M,0
+251,1989-10-25,Avusturya,UEFA,Dünya Kupası Elemeleri,3,0,İç Saha,Türkiye,İstanbul,Tınaz Tırpan,,,G,3
+252,1989-11-15,Sovyetler Birliği,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,Sovyetler Birliği,Simferopol,Tınaz Tırpan,,,M,0
+253,1990-04-11,Danimarka,UEFA,Özel Maç,0,1,Dış Saha,Danimarka,Kopenhag,Fatih Terim,,,M,0
+254,1990-05-27,İrlanda,UEFA,Özel Maç,0,0,İç Saha,Türkiye,İzmir,Sepp Piontek,,,B,1
+255,1990-09-05,Macaristan,UEFA,Özel Maç,1,4,Dış Saha,Macaristan,Budapeşte,Sepp Piontek,,,M,0
+256,1990-10-17,İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,0,5,Dış Saha,İrlanda,Dublin,Sepp Piontek,,,M,0
+257,1990-11-14,Polonya,UEFA,Avrupa Şampiyonası Elemeleri,0,1,İç Saha,Türkiye,İstanbul,Sepp Piontek,,,M,0
+258,1991-02-27,Yugoslavya,UEFA,Özel Maç,1,1,İç Saha,Türkiye,İzmir,Sepp Piontek,,,B,1
+259,1991-03-27,Tunus,CAF,Özel Maç,0,0,Dış Saha,Tunus,Rades,Sepp Piontek,,,B,1
+260,1991-04-17,Polonya,UEFA,Avrupa Şampiyonası Elemeleri,0,3,Dış Saha,Polonya,Varşova,Sepp Piontek,,,M,0
+261,1991-05-01,İngiltere,UEFA,Avrupa Şampiyonası Elemeleri,0,1,İç Saha,Türkiye,İzmir,Sepp Piontek,,,M,0
+262,1991-07-15,Faroe Adaları,UEFA,Özel Maç,1,1,Dış Saha,Faroe Adaları,Tórshavn,Sepp Piontek,,,B,1
+263,1991-07-17,İzlanda,UEFA,Özel Maç,1,5,Dış Saha,İzlanda,Reykjavík,Sepp Piontek,,,M,0
+264,1991-08-22,Bulgaristan,UEFA,Özel Maç,0,0,Dış Saha,Bulgaristan,Eski Zağra,Sepp Piontek,,,B,1
+265,1991-09-04,ABD,CONCACAF,Özel Maç,1,1,İç Saha,Türkiye,İstanbul,Sepp Piontek,,,B,1
+266,1991-10-16,İngiltere,UEFA,Avrupa Şampiyonası Elemeleri,0,1,Dış Saha,İngiltere,Londra,Sepp Piontek,,,M,0
+267,1991-11-13,İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,1,3,İç Saha,Türkiye,İstanbul,Sepp Piontek,,,M,0
+268,1992-02-12,Finlandiya,UEFA,Özel Maç,1,1,İç Saha,Türkiye,Adana,Sepp Piontek,42,44,B,1
+269,1992-03-25,Lüksemburg,UEFA,Özel Maç,3,2,Dış Saha,Lüksemburg,Lüksemburg,Sepp Piontek,42,103,G,3
+270,1992-04-08,Danimarka,UEFA,Özel Maç,2,1,İç Saha,Türkiye,Ankara,Sepp Piontek,42,9,G,3
+271,1992-05-30,Almanya,UEFA,Özel Maç,0,1,Dış Saha,Almanya,Gelsenkirchen,Sepp Piontek,42,1,M,0
+272,1992-08-26,Bulgaristan,UEFA,Özel Maç,3,2,İç Saha,Türkiye,İstanbul,Sepp Piontek,42,26,G,3
+273,1992-09-23,Polonya,UEFA,Dünya Kupası Elemeleri,0,1,Dış Saha,Polonya,Poznań,Sepp Piontek,42,20,M,0
+274,1992-10-28,San Marino,UEFA,Dünya Kupası Elemeleri,4,1,İç Saha,Türkiye,Ankara,Sepp Piontek,42,126,G,3
+275,1992-11-18,İngiltere,UEFA,Dünya Kupası Elemeleri,0,4,Dış Saha,İngiltere,Londra,Sepp Piontek,42,5,M,0
+276,1992-12-16,Hollanda,UEFA,Dünya Kupası Elemeleri,1,3,İç Saha,Türkiye,İstanbul,Sepp Piontek,42,7,M,0
+277,1993-02-24,Hollanda,UEFA,Dünya Kupası Elemeleri,1,3,Dış Saha,Hollanda,Utrecht,Sepp Piontek,52,3,M,0
+278,1993-03-10,San Marino,UEFA,Dünya Kupası Elemeleri,0,0,Dış Saha,San Marino,Serravalle,Sepp Piontek,52,121,B,1
+279,1993-03-31,İngiltere,UEFA,Dünya Kupası Elemeleri,0,2,İç Saha,Türkiye,İzmir,Sepp Piontek,51,12,M,0
+280,1993-04-28,Norveç,UEFA,Dünya Kupası Elemeleri,1,3,Dış Saha,Norveç,Oslo,Sepp Piontek,57,3,M,0
+281,1993-10-27,Polonya,UEFA,Dünya Kupası Elemeleri,2,1,İç Saha,Türkiye,İstanbul,Fatih Terim,67,23,G,3
+282,1993-11-10,Norveç,UEFA,Dünya Kupası Elemeleri,2,1,İç Saha,Türkiye,İstanbul,Fatih Terim,67,2,G,3
+283,1994-02-23,Çek Cumhuriyeti,UEFA,Özel Maç,1,4,İç Saha,Türkiye,İstanbul,Fatih Terim,52,19,M,0
+284,1994-04-20,Rusya,UEFA,Özel Maç,0,1,İç Saha,Türkiye,Bursa,Fatih Terim,57,12,M,0
+285,1994-08-31,Kuzey Makedonya,UEFA,Özel Maç,2,0,Dış Saha,Kuzey Makedonya,Üsküp,Fatih Terim,57,117,G,3
+286,1994-09-07,Macaristan,UEFA,Avrupa Şampiyonası Elemeleri,2,2,Dış Saha,Macaristan,Budapeşte,Fatih Terim,57,55,B,1
+287,1994-10-12,İzlanda,UEFA,Avrupa Şampiyonası Elemeleri,5,0,İç Saha,Türkiye,İstanbul,Fatih Terim,39,37,G,3
+288,1994-12-14,İsviçre,UEFA,Avrupa Şampiyonası Elemeleri,1,2,İç Saha,Türkiye,İstanbul,Fatih Terim,48,7,M,0
+289,1994-12-21,İtalya,UEFA,Özel Maç,1,3,Dış Saha,İtalya,Pescara,Fatih Terim,48,4,M,0
+290,1995-02-15,Romanya,UEFA,Özel Maç,1,1,İç Saha,Türkiye,İzmir,Fatih Terim,48,11,B,1
+291,1995-03-08,İsrail,UEFA,Özel Maç,2,1,İç Saha,Türkiye,İstanbul,Fatih Terim,49,40,G,3
+292,1995-03-29,İsveç,UEFA,Avrupa Şampiyonası Elemeleri,2,1,İç Saha,Türkiye,İstanbul,Fatih Terim,49,4,G,3
+293,1995-04-26,İsviçre,UEFA,Avrupa Şampiyonası Elemeleri,2,1,Dış Saha,İsviçre,Bern,Fatih Terim,37,12,G,3
+294,1995-06-04,Kanada,CONCACAF,Özel Maç,3,1,Dış Saha,Kanada,Toronto,Fatih Terim,30,67,G,3
+295,1995-06-07,Kanada,CONCACAF,Özel Maç,3,0,Dış Saha,Kanada,Montreal,Fatih Terim,30,67,G,3
+296,1995-06-11,Honduras,CONCACAF,Özel Maç,1,0,Dış Saha,Kanada,Toronto,Fatih Terim,30,57,G,3
+297,1995-06-17,Paraguay,CONMEBOL,Şili Turnuvası,0,0,Şampiyona Ülkesi,Şili,Iquique,Fatih Terim,25,100,B,1
+298,1995-06-19,Yeni Zelanda,OFC,Şili Turnuvası,2,1,Şampiyona Ülkesi,Şili,Coquimbo,Fatih Terim,25,108,G,3
+299,1995-06-22,Şili,CONMEBOL,Şili Turnuvası,0,0,Şampiyona Ülkesi,Şili,Santiago,Fatih Terim,25,42,B,1
+300,1995-08-30,Kuzey Makedonya,UEFA,Özel Maç,2,1,İç Saha,Türkiye,İstanbul,Fatih Terim,31,99,G,3
+301,1995-09-06,Macaristan,UEFA,Avrupa Şampiyonası Elemeleri,2,0,İç Saha,Türkiye,İstanbul,Fatih Terim,31,61,G,3
+302,1995-10-04,Finlandiya,UEFA,Özel Maç,0,0,Dış Saha,Finlandiya,Helsinki,Fatih Terim,39,47,B,1
+303,1995-10-11,İzlanda,UEFA,Avrupa Şampiyonası Elemeleri,0,0,Dış Saha,İzlanda,Reykjavík,Fatih Terim,39,37,B,1
+304,1995-11-15,İsveç,UEFA,Avrupa Şampiyonası Elemeleri,2,2,Dış Saha,İsveç,Stockholm,Fatih Terim,28,13,B,1
+305,1996-02-14,Belarus,UEFA,Özel Maç,3,2,İç Saha,Türkiye,İzmir,Mustafa Denizli,28,86,G,3
+306,1996-03-26,Çek Cumhuriyeti,UEFA,Özel Maç,0,3,Dış Saha,Çek Cumhuriyeti,Ostrava,Mustafa Denizli,31,13,M,0
+307,1996-04-09,Azerbaycan,UEFA,Özel Maç,1,0,Dış Saha,Azerbaycan,Bakü,Mustafa Denizli,31,141,G,3
+308,1996-05-01,Ukrayna,UEFA,Özel Maç,3,2,İç Saha,Türkiye,Samsun,Mustafa Denizli,30,69,G,3
+309,1996-05-29,Estonya,UEFA,Özel Maç,0,0,Dış Saha,İspanya,Tallinn,Mustafa Denizli,30,115,B,1
+310,1996-06-02,Finlandiya,UEFA,Özel Maç,2,1,Dış Saha,Finlandiya,Helsinki,Mustafa Denizli,30,59,G,3
+311,1996-06-11,Hırvatistan,UEFA,Avrupa Şampiyonası Finalleri,0,1,Şampiyona Ülkesi,İngiltere,Nottingham,Mustafa Denizli,30,27,M,0
+312,1996-06-14,Portekiz,UEFA,Avrupa Şampiyonası Finalleri,0,1,Şampiyona Ülkesi,İngiltere,Nottingham,Mustafa Denizli,30,18,M,0
+313,1996-06-19,Danimarka,UEFA,Avrupa Şampiyonası Finalleri,0,3,Şampiyona Ülkesi,İngiltere,Sheffield,Mustafa Denizli,30,11,M,0
+314,1996-08-14,Moldova,UEFA,Özel Maç,2,0,İç Saha,Türkiye,İstanbul,Mustafa Denizli,31,115,G,3
+315,1996-08-31,Belçika,UEFA,Dünya Kupası Elemeleri,1,2,Dış Saha,Belçika,Brüksel,Mustafa Denizli,29,43,M,0
+316,1996-10-09,Fransa,UEFA,Özel Maç,0,4,Dış Saha,Fransa,Paris,Mustafa Denizli,33,3,M,0
+317,1996-11-10,San Marino,UEFA,Dünya Kupası Elemeleri,7,0,İç Saha,Türkiye,İstanbul,Mustafa Denizli,35,161,G,3
+318,1996-12-14,Galler,UEFA,Dünya Kupası Elemeleri,0,0,Dış Saha,Galler,Cardiff,Mustafa Denizli,31,82,B,1
+319,1997-02-12,Finlandiya,UEFA,Özel Maç,1,1,İç Saha,Türkiye,Denizli,Mustafa Denizli,31,79,B,1
+320,1997-04-02,Hollanda,UEFA,Dünya Kupası Elemeleri,1,0,İç Saha,Türkiye,Bursa,Mustafa Denizli,29,9,G,3
+321,1997-04-30,Belçika,UEFA,Dünya Kupası Elemeleri,1,3,İç Saha,Türkiye,İstanbul,Mustafa Denizli,31,39,M,0
+322,1997-06-12,Hırvatistan,UEFA,Kırım Kupası,1,1,Şampiyona Ülkesi,Japonya,Sendai,Mustafa Denizli,42,28,B,1
+323,1997-06-15,Japonya,AFC,Kırım Kupası,0,1,Şampiyona Ülkesi,Japonya,Osaka,Mustafa Denizli,42,18,M,0
+324,1997-08-20,Galler,UEFA,Dünya Kupası Elemeleri,6,4,İç Saha,Türkiye,İstanbul,Mustafa Denizli,52,91,G,3
+325,1997-09-10,San Marino,UEFA,Dünya Kupası Elemeleri,5,0,Dış Saha,San Marino,Serravalle,Mustafa Denizli,52,167,G,3
+326,1997-10-11,Hollanda,UEFA,Dünya Kupası Elemeleri,0,0,Dış Saha,Hollanda,Amsterdam,Mustafa Denizli,39,4,B,1
+327,1998-01-21,Arnavutluk,UEFA,Özel Maç,1,4,İç Saha,Türkiye,Antalya,Mustafa Denizli,43,116,M,0
+328,1998-02-18,İsrail,UEFA,Özel Maç,0,4,Dış Saha,İsrail,Tel Aviv,Mustafa Denizli,43,63,M,0
+329,1998-04-22,Rusya,UEFA,Özel Maç,0,1,Dış Saha,Rusya,Moskova,Mustafa Denizli,54,17,M,0
+330,1998-09-05,Kuzey İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,3,0,İç Saha,Türkiye,İstanbul,Mustafa Denizli,54,90,G,3
+331,1998-10-10,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,Bursa,Mustafa Denizli,62,3,G,3
+332,1998-10-14,Finlandiya,UEFA,Avrupa Şampiyonası Elemeleri,1,3,İç Saha,Türkiye,İstanbul,Mustafa Denizli,62,55,M,0
+333,1999-03-27,Moldova,UEFA,Avrupa Şampiyonası Elemeleri,2,0,İç Saha,Türkiye,İstanbul,Mustafa Denizli,46,103,G,3
+334,1999-06-05,Finlandiya,UEFA,Avrupa Şampiyonası Elemeleri,4,2,Dış Saha,Finlandiya,Helsinki,Mustafa Denizli,42,57,G,3
+335,1999-09-04,Kuzey İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,3,0,Dış Saha,Kuzey İrlanda,Belfast,Mustafa Denizli,40,71,G,3
+336,1999-09-08,Moldova,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Moldova,Kişinev,Mustafa Denizli,40,100,B,1
+337,1999-10-09,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,0,0,Dış Saha,Almanya,Münih,Mustafa Denizli,35,5,B,1
+338,1999-11-13,İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,İrlanda,Dublin,Mustafa Denizli,37,35,B,1
+339,1999-11-17,İrlanda,UEFA,Avrupa Şampiyonası Elemeleri,0,0,İç Saha,Türkiye,Bursa,Mustafa Denizli,33,36,B,1
+340,2000-02-23,Norveç,UEFA,Özel Maç,0,2,İç Saha,Türkiye,İstanbul,Mustafa Denizli,31,7,M,0
+341,2000-06-11,İtalya,UEFA,Avrupa Şampiyonası Finalleri,1,2,Şampiyona Ülkesi,Hollanda,Arnhem,Mustafa Denizli,35,14,M,0
+342,2000-06-15,İsveç,UEFA,Avrupa Şampiyonası Finalleri,0,0,Şampiyona Ülkesi,Hollanda,Eindhoven,Mustafa Denizli,35,16,B,1
+343,2000-06-19,Belçika,UEFA,Avrupa Şampiyonası Finalleri,2,0,Şampiyona Ülkesi,Belçika,Brüksel,Mustafa Denizli,35,30,G,3
+344,2000-06-24,Portekiz,UEFA,Avrupa Şampiyonası Finalleri,0,2,Şampiyona Ülkesi,Hollanda,Amsterdam,Mustafa Denizli,35,15,M,0
+345,2000-08-16,Bosna-Hersek,UEFA,Özel Maç,0,2,Dış Saha,Bosna-Hersek,Saraybosna,Şenol Güneş,30,82,M,0
+346,2000-09-02,Moldova,UEFA,Dünya Kupası Elemeleri,2,0,İç Saha,Türkiye,İstanbul,Şenol Güneş,30,95,G,3
+347,2000-10-07,İsveç,UEFA,Dünya Kupası Elemeleri,1,1,Dış Saha,İsveç,Göteborg,Şenol Güneş,30,21,B,1
+348,2000-10-11,Azerbaycan,UEFA,Dünya Kupası Elemeleri,1,0,Dış Saha,Azerbaycan,Bakü,Şenol Güneş,30,113,G,3
+349,2000-11-15,Fransa,UEFA,Özel Maç,0,4,İç Saha,Türkiye,İstanbul,Şenol Güneş,29,2,M,0
+350,2001-02-28,Hollanda,UEFA,Özel Maç,0,0,Dış Saha,Hollanda,Amsterdam,Şenol Güneş,30,8,B,1
+351,2001-03-24,Slovakya,UEFA,Dünya Kupası Elemeleri,1,1,İç Saha,Türkiye,İstanbul,Şenol Güneş,29,23,B,1
+352,2001-03-28,Kuzey Makedonya,UEFA,Dünya Kupası Elemeleri,2,1,Dış Saha,Kuzey Makedonya,Üsküp,Şenol Güneş,29,71,G,3
+353,2001-04-25,Arnavutluk,UEFA,Özel Maç,0,2,İç Saha,Türkiye,Gaziantep,Şenol Güneş,26,78,M,0
+354,2001-06-02,Azerbaycan,UEFA,Dünya Kupası Elemeleri,3,0,İç Saha,Türkiye,İstanbul,Şenol Güneş,29,117,G,3
+355,2001-06-06,Kuzey Makedonya,UEFA,Dünya Kupası Elemeleri,3,3,İç Saha,Türkiye,Bursa,Şenol Güneş,29,82,B,1
+356,2001-08-15,Norveç,UEFA,Özel Maç,1,1,Dış Saha,Norveç,Oslo,Şenol Güneş,36,21,B,1
+357,2001-09-01,Slovakya,UEFA,Dünya Kupası Elemeleri,1,0,Dış Saha,Slovakya,Bratislava,Şenol Güneş,33,40,G,3
+358,2001-09-05,İsveç,UEFA,Dünya Kupası Elemeleri,1,2,İç Saha,Türkiye,İstanbul,Şenol Güneş,33,19,M,0
+359,2001-10-06,Moldova,UEFA,Dünya Kupası Elemeleri,3,0,Dış Saha,Moldova,Kişinev,Şenol Güneş,34,100,G,3
+360,2001-11-10,Avusturya,UEFA,Dünya Kupası Elemeleri,1,0,Dış Saha,Avusturya,Viyana,Şenol Güneş,34,53,G,3
+361,2001-11-14,Avusturya,UEFA,Dünya Kupası Elemeleri,5,0,İç Saha,Türkiye,İstanbul,Şenol Güneş,34,53,G,3
+362,2002-02-12,Ekvador,CONMEBOL,Özel Maç,0,1,İç Saha,Hollanda,Breda,Şenol Güneş,23,38,M,0
+363,2002-03-26,Güney Kore,AFC,Özel Maç,0,0,Diğer Ülke,Almanya,Bochum,Şenol Güneş,25,41,B,1
+364,2002-04-17,Şili,CONMEBOL,Özel Maç,2,0,Diğer Ülke,Hollanda,Kerkrade,Şenol Güneş,25,44,G,3
+365,2002-05-23,Güney Afrika,CAF,Özel Maç,0,2,Dış Saha,Hong Kong,Hong Kong,Şenol Güneş,22,37,M,0
+366,2002-06-03,Brezilya,CONMEBOL,Dünya Şampiyonası Finalleri,1,2,Şampiyona Ülkesi,Güney Kore,Ulsan,Şenol Güneş,22,2,M,0
+367,2002-06-09,Kosta Rika,CONCACAF,Dünya Şampiyonası Finalleri,1,1,Şampiyona Ülkesi,Güney Kore,İncheon,Şenol Güneş,22,29,B,1
+368,2002-06-13,Çin,AFC,Dünya Şampiyonası Finalleri,3,0,Şampiyona Ülkesi,Güney Kore,Seul,Şenol Güneş,22,50,G,3
+369,2002-06-18,Japonya,AFC,Dünya Şampiyonası Finalleri,1,0,Şampiyona Ülkesi,Japonya,Rifu,Şenol Güneş,22,32,G,3
+370,2002-06-22,Senegal,CAF,Dünya Şampiyonası Finalleri,1,0,Şampiyona Ülkesi,Japonya,Osaka,Şenol Güneş,22,42,G,3
+371,2002-06-26,Brezilya,CONMEBOL,Dünya Şampiyonası Finalleri,0,1,Şampiyona Ülkesi,Japonya,Saitama,Şenol Güneş,22,2,M,0
+372,2002-06-29,Güney Kore,AFC,Dünya Şampiyonası Finalleri,3,2,Şampiyona Ülkesi,Güney Kore,Daegu,Şenol Güneş,22,40,G,3
+373,2002-08-21,Gürcistan,UEFA,Özel Maç,3,0,İç Saha,Türkiye,Trabzon,Şenol Güneş,11,53,G,3
+374,2002-09-07,Slovakya,UEFA,Avrupa Şampiyonası Elemeleri,3,0,İç Saha,Türkiye,İstanbul,Şenol Güneş,11,45,G,3
+375,2002-10-12,Kuzey Makedonya,UEFA,Avrupa Şampiyonası Elemeleri,2,1,Dış Saha,Kuzey Makedonya,Üsküp,Şenol Güneş,7,90,G,3
+376,2002-10-16,Lihtenştayn,UEFA,Avrupa Şampiyonası Elemeleri,5,0,İç Saha,Türkiye,İstanbul,Şenol Güneş,7,147,G,3
+377,2002-11-20,İtalya,UEFA,Özel Maç,1,1,Dış Saha,İtalya,Pescara,Şenol Güneş,8,11,B,1
+378,2003-02-12,Ukrayna,UEFA,Özel Maç,0,0,İç Saha,Türkiye,İzmir,Şenol Güneş,7,46,B,1
+379,2003-04-02,İngiltere,UEFA,Avrupa Şampiyonası Elemeleri,0,2,Dış Saha,İngiltere,Sunderland,Şenol Güneş,7,9,M,0
+380,2003-04-30,Çek Cumhuriyeti,UEFA,Özel Maç,0,4,Dış Saha,Çek Cumhuriyeti,Teplice,Şenol Güneş,8,13,M,0
+381,2003-06-07,Slovakya,UEFA,Avrupa Şampiyonası Elemeleri,1,0,Dış Saha,Slovakya,Bratislava,Şenol Güneş,8,53,G,3
+382,2003-06-11,Kuzey Makedonya,UEFA,Avrupa Şampiyonası Elemeleri,3,2,İç Saha,Türkiye,İstanbul,Şenol Güneş,8,93,G,3
+383,2003-06-19,ABD,CONCACAF,FIFA Konfederasyon Kupası,2,1,Şampiyona Ülkesi,Fransa,Saint-Étienne,Ünal Karaman,8,10,G,3
+384,2003-06-21,Kamerun,CAF,FIFA Konfederasyon Kupası,0,1,Şampiyona Ülkesi,Fransa,Paris,Ünal Karaman,8,18,M,0
+385,2003-06-23,Brezilya,CONMEBOL,FIFA Konfederasyon Kupası,2,2,Şampiyona Ülkesi,Fransa,Saint-Étienne,Ünal Karaman,8,1,B,1
+386,2003-06-26,Fransa,UEFA,FIFA Konfederasyon Kupası,2,3,Şampiyona Ülkesi,Fransa,Paris,Ünal Karaman,7,2,M,0
+387,2003-06-28,Kolombiya,CONMEBOL,FIFA Konfederasyon Kupası,2,1,Şampiyona Ülkesi,Fransa,Saint-Étienne,Ünal Karaman,7,22,G,3
+388,2003-08-20,Moldova,UEFA,Özel Maç,2,0,İç Saha,Türkiye,Ankara,Ünal Karaman,7,105,G,3
+389,2003-09-06,Lihtenştayn,UEFA,Avrupa Şampiyonası Elemeleri,3,0,Dış Saha,Lihtenştayn,Vaduz,Ünal Karaman,7,145,G,3
+390,2003-09-09,İrlanda,UEFA,Özel Maç,2,2,Dış Saha,İrlanda,Dublin,Ünal Karaman,7,13,B,1
+391,2003-10-11,İngiltere,UEFA,Avrupa Şampiyonası Elemeleri,0,0,İç Saha,Türkiye,İstanbul,Ünal Karaman,8,6,B,1
+392,2003-11-15,Letonya,UEFA,Avrupa Şampiyonası Elemeleri,0,1,Dış Saha,Letonya,Riga,Ünal Karaman,8,69,M,0
+393,2003-11-19,Letonya,UEFA,Avrupa Şampiyonası Elemeleri,2,2,İç Saha,Türkiye,İstanbul,Ünal Karaman,7,56,B,1
+394,2004-02-18,Danimarka,UEFA,Özel Maç,0,1,İç Saha,Türkiye,Adana,Şenol Güneş,9,14,M,0
+395,2004-03-31,Hırvatistan,UEFA,Özel Maç,2,2,Dış Saha,Hırvatistan,Zagreb,Ünal Karaman,9,20,B,1
+396,2004-04-28,Belçika,UEFA,Özel Maç,3,2,Dış Saha,Belçika,Brüksel,Ersun Yanal,8,16,G,3
+397,2004-05-21,Avustralya,AFC,Özel Maç,3,1,Dış Saha,Avustralya,Sidney,Ersun Yanal,7,89,G,3
+398,2004-05-24,Avustralya,AFC,Özel Maç,1,0,Dış Saha,Avustralya,Melbourne,Ersun Yanal,7,89,G,3
+399,2004-06-02,Güney Kore,AFC,Özel Maç,1,0,Dış Saha,Güney Kore,Seul,Ersun Yanal,7,19,G,3
+400,2004-06-05,Güney Kore,AFC,Özel Maç,1,2,Dış Saha,Güney Kore,Daegu,Ersun Yanal,7,19,M,0
+401,2004-08-18,Belarus,UEFA,Özel Maç,1,2,İç Saha,Türkiye,Denizli,Ersun Yanal,10,83,M,0
+402,2004-09-04,Gürcistan,UEFA,Dünya Kupası Elemeleri,1,1,İç Saha,Türkiye,Trabzon,Ersun Yanal,13,112,B,1
+403,2004-09-08,Yunanistan,UEFA,Dünya Kupası Elemeleri,0,0,Dış Saha,Yunanistan,Pire,Ersun Yanal,13,14,B,1
+404,2004-10-09,Kazakistan,UEFA,Dünya Kupası Elemeleri,4,0,İç Saha,Türkiye,İstanbul,Ersun Yanal,12,145,G,3
+405,2004-10-13,Danimarka,UEFA,Dünya Kupası Elemeleri,1,1,Dış Saha,Danimarka,Kopenhag,Ersun Yanal,12,15,B,1
+406,2004-11-17,Ukrayna,UEFA,Dünya Kupası Elemeleri,0,3,İç Saha,Türkiye,İstanbul,Ersun Yanal,12,67,M,0
+407,2005-03-26,Arnavutluk,UEFA,Dünya Kupası Elemeleri,2,0,İç Saha,Türkiye,İstanbul,Ersun Yanal,15,88,G,3
+408,2005-03-30,Gürcistan,UEFA,Dünya Kupası Elemeleri,5,2,Dış Saha,Gürcistan,Tiflis,Ersun Yanal,15,100,G,3
+409,2005-06-04,Yunanistan,UEFA,Dünya Kupası Elemeleri,0,0,İç Saha,Türkiye,İstanbul,Ersun Yanal,14,12,B,1
+410,2005-06-08,Kazakistan,UEFA,Dünya Kupası Elemeleri,6,0,Dış Saha,Kazakistan,Almatı,Ersun Yanal,14,149,G,3
+411,2005-08-17,Bulgaristan,UEFA,Özel Maç,1,3,Dış Saha,Bulgaristan,Sofya,Fatih Terim,12,46,M,0
+412,2005-09-03,Danimarka,UEFA,Dünya Kupası Elemeleri,2,2,İç Saha,Türkiye,İstanbul,Fatih Terim,12,18,B,1
+413,2005-09-07,Ukrayna,UEFA,Dünya Kupası Elemeleri,1,0,Dış Saha,Ukrayna,Kiev,Fatih Terim,12,36,G,3
+414,2005-10-08,Almanya,UEFA,Özel Maç,2,1,İç Saha,Türkiye,İstanbul,Fatih Terim,12,15,G,3
+415,2005-10-12,Arnavutluk,UEFA,Dünya Kupası Elemeleri,1,0,Dış Saha,Arnavutluk,Tiran,Fatih Terim,12,86,G,3
+416,2005-11-12,İsviçre,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,İsviçre,Bern,Fatih Terim,11,38,M,0
+417,2005-11-16,İsviçre,UEFA,Dünya Kupası Elemeleri,4,2,İç Saha,Türkiye,İstanbul,Fatih Terim,11,38,G,3
+418,2006-03-01,Çek Cumhuriyeti,UEFA,Özel Maç,2,2,İç Saha,Türkiye,İzmir,Fatih Terim,11,2,B,1
+419,2006-04-12,Azerbaycan,UEFA,Özel Maç,1,1,Dış Saha,Azerbaycan,Bakü,Fatih Terim,11,114,B,1
+420,2006-05-24,Belçika,UEFA,Özel Maç,3,3,Dış Saha,Belçika,Genk,Fatih Terim,14,56,B,1
+421,2006-05-26,Gana,CAF,Özel Maç,1,1,Diğer Ülke,Almanya,Bochum,Fatih Terim,14,48,B,1
+422,2006-05-28,Estonya,UEFA,Özel Maç,1,1,İç Saha,Almanya,Hamburg,Fatih Terim,14,77,B,1
+423,2006-05-31,Suudi Arabistan,AFC,Özel Maç,1,0,Diğer Ülke,Almanya,Offenbach,Fatih Terim,14,34,G,3
+424,2006-06-02,Angola,CAF,Özel Maç,3,2,Diğer Ülke,Hollanda,Sittard,Fatih Terim,14,57,G,3
+425,2006-06-04,Kuzey Makedonya,UEFA,Özel Maç,0,1,İç Saha,Almanya,Krefeld,Fatih Terim,14,91,M,0
+426,2006-08-16,Lüksemburg,UEFA,Özel Maç,1,0,Dış Saha,Lüksemburg,Lüksemburg,Fatih Terim,28,195,G,3
+427,2006-09-06,Malta,UEFA,Avrupa Şampiyonası Elemeleri,2,0,İç Saha,Almanya,Frankfurt,Fatih Terim,28,122,G,3
+428,2006-10-07,Macaristan,UEFA,Avrupa Şampiyonası Elemeleri,1,0,Dış Saha,Macaristan,Budapeşte,Fatih Terim,28,59,G,3
+429,2006-10-11,Moldova,UEFA,Avrupa Şampiyonası Elemeleri,5,0,İç Saha,Almanya,Frankfurt,Fatih Terim,28,85,G,3
+430,2006-11-15,İtalya,UEFA,Özel Maç,1,1,Dış Saha,İtalya,Floransa,Fatih Terim,21,2,B,1
+431,2007-02-07,Gürcistan,UEFA,Özel Maç,0,1,Dış Saha,Gürcistan,Tiflis,Fatih Terim,27,95,M,0
+432,2007-03-24,Yunanistan,UEFA,Avrupa Şampiyonası Elemeleri,4,1,Dış Saha,Yunanistan,Pire,Fatih Terim,27,13,G,3
+433,2007-03-28,Norveç,UEFA,Avrupa Şampiyonası Elemeleri,2,2,İç Saha,Almanya,Frankfurt,Fatih Terim,27,43,B,1
+434,2007-06-02,Bosna-Hersek,UEFA,Avrupa Şampiyonası Elemeleri,2,3,Dış Saha,Bosna-Hersek,Saraybosna,Fatih Terim,19,48,M,0
+435,2007-06-05,Brezilya,CONMEBOL,Özel Maç,0,0,Diğer Ülke,Almanya,Dortmund,Fatih Terim,19,2,B,1
+436,2007-08-22,Romanya,UEFA,Özel Maç,0,2,Dış Saha,Romanya,Bükreş,Fatih Terim,22,13,M,0
+437,2007-09-08,Malta,UEFA,Avrupa Şampiyonası Elemeleri,2,2,Dış Saha,Malta,Ta’ Qali,Fatih Terim,22,115,B,1
+438,2007-09-12,Macaristan,UEFA,Avrupa Şampiyonası Elemeleri,3,0,İç Saha,Türkiye,İstanbul,Fatih Terim,22,65,G,3
+439,2007-10-13,Moldova,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Moldova,Kişinev,Fatih Terim,21,81,B,1
+440,2007-10-17,Yunanistan,UEFA,Avrupa Şampiyonası Elemeleri,0,1,İç Saha,Türkiye,İstanbul,Fatih Terim,21,15,M,0
+441,2007-11-17,Norveç,UEFA,Avrupa Şampiyonası Elemeleri,2,1,Dış Saha,Norveç,Oslo,Fatih Terim,28,21,G,3
+442,2007-11-21,Bosna-Hersek,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,İstanbul,Fatih Terim,28,48,G,3
+443,2008-02-06,İsveç,UEFA,Özel Maç,0,0,İç Saha,Türkiye,İstanbul,Fatih Terim,16,22,B,1
+444,2008-03-26,Belarus,UEFA,Özel Maç,2,2,Dış Saha,Belarus,Minsk,Fatih Terim,18,61,B,1
+445,2008-05-20,Slovakya,UEFA,Özel Maç,1,0,Diğer Ülke,Almanya,Bielefeld,Fatih Terim,25,66,G,3
+446,2008-05-25,Uruguay,CONMEBOL,Özel Maç,2,3,Diğer Ülke,Almanya,Bochum,Fatih Terim,25,22,M,0
+447,2008-05-29,Finlandiya,UEFA,Özel Maç,2,0,Diğer Ülke,Almanya,Duisburg,Fatih Terim,25,34,G,3
+448,2008-06-07,Portekiz,UEFA,Avrupa Şampiyonası Finalleri,0,2,Şampiyona Ülkesi,İsviçre,Cenevre,Fatih Terim,20,11,M,0
+449,2008-06-11,İsviçre,UEFA,Avrupa Şampiyonası Finalleri,2,1,Şampiyona Ülkesi,İsviçre,Basel,Fatih Terim,20,44,G,3
+450,2008-06-15,Çek Cumhuriyeti,UEFA,Avrupa Şampiyonası Finalleri,3,2,Şampiyona Ülkesi,İsviçre,Cenevre,Fatih Terim,20,6,G,3
+451,2008-06-20,Hırvatistan,UEFA,Avrupa Şampiyonası Finalleri,1,1,Şampiyona Ülkesi,Avusturya,Viyana,Fatih Terim,20,15,B,1
+452,2008-06-25,Almanya,UEFA,Avrupa Şampiyonası Finalleri,2,3,Şampiyona Ülkesi,İsviçre,Basel,Fatih Terim,20,5,M,0
+453,2008-08-20,Şili,CONMEBOL,Özel Maç,1,0,İç Saha,Türkiye,Kocaeli,Fatih Terim,13,39,G,3
+454,2008-09-06,Ermenistan,UEFA,Dünya Kupası Elemeleri,2,0,Dış Saha,Ermenistan,Erivan,Fatih Terim,10,98,G,3
+455,2008-09-10,Belçika,UEFA,Dünya Kupası Elemeleri,1,1,İç Saha,Türkiye,İstanbul,Fatih Terim,10,55,B,1
+456,2008-10-11,Bosna-Hersek,UEFA,Dünya Kupası Elemeleri,2,1,İç Saha,Türkiye,İstanbul,Fatih Terim,13,75,G,3
+457,2008-10-15,Estonya,UEFA,Dünya Kupası Elemeleri,0,0,Dış Saha,İspanya,Tallinn,Fatih Terim,13,137,B,1
+458,2008-11-19,Avusturya,UEFA,Özel Maç,4,2,Dış Saha,Avusturya,Viyana,Fatih Terim,13,92,G,3
+459,2009-02-11,Fildişi Sahili,CAF,Özel Maç,1,1,İç Saha,Türkiye,İzmir,Fatih Terim,10,36,B,1
+460,2009-03-28,İspanya,UEFA,Dünya Kupası Elemeleri,0,1,Dış Saha,İspanya,Madrid,Fatih Terim,11,1,M,0
+461,2009-04-01,İspanya,UEFA,Dünya Kupası Elemeleri,1,2,İç Saha,Türkiye,İstanbul,Fatih Terim,11,1,M,0
+462,2009-06-02,Azerbaycan,UEFA,Özel Maç,2,0,İç Saha,Türkiye,Kayseri,Fatih Terim,14,142,G,3
+463,2009-06-05,Fransa,UEFA,Özel Maç,0,1,Dış Saha,Fransa,Lyon,Fatih Terim,12,10,M,0
+464,2009-08-12,Ukrayna,UEFA,Özel Maç,3,0,Dış Saha,Ukrayna,Kiev,Fatih Terim,28,19,G,3
+465,2009-09-05,Estonya,UEFA,Dünya Kupası Elemeleri,4,2,İç Saha,Türkiye,Kayseri,Fatih Terim,27,114,G,3
+466,2009-09-09,Bosna-Hersek,UEFA,Dünya Kupası Elemeleri,1,1,Dış Saha,Bosna-Hersek,Zenica,Fatih Terim,27,46,B,1
+467,2009-10-10,Belçika,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,Belçika,Brüksel,Fatih Terim,27,68,M,0
+468,2009-10-14,Ermenistan,UEFA,Dünya Kupası Elemeleri,2,0,İç Saha,Türkiye,Bursa,Fatih Terim,27,125,G,3
+469,2010-03-03,Honduras,CONCACAF,Özel Maç,2,0,İç Saha,Türkiye,İstanbul,Oğuz Çetin,41,35,G,3
+470,2010-05-22,Çek Cumhuriyeti,UEFA,Özel Maç,2,1,Diğer Ülke,ABD,Harrison,Oğuz Çetin,33,29,G,3
+471,2010-05-26,Kuzey İrlanda,UEFA,Özel Maç,2,0,Diğer Ülke,ABD,New Britain,Oğuz Çetin,29,56,G,3
+472,2010-05-29,ABD,CONCACAF,Özel Maç,1,2,Dış Saha,ABD,Philadelphia,Oğuz Çetin,29,14,M,0
+473,2010-08-11,Romanya,UEFA,Özel Maç,2,0,İç Saha,Türkiye,İstanbul,Guus Hiddink,28,42,G,3
+474,2010-09-03,Kazakistan,UEFA,Avrupa Şampiyonası Elemeleri,3,0,Dış Saha,Kazakistan,Astana,Guus Hiddink,28,125,G,3
+475,2010-09-07,Belçika,UEFA,Avrupa Şampiyonası Elemeleri,3,2,İç Saha,Türkiye,İstanbul,Guus Hiddink,28,48,G,3
+476,2010-10-08,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,0,3,Dış Saha,Almanya,Berlin,Guus Hiddink,21,3,M,0
+477,2010-10-12,Azerbaycan,UEFA,Avrupa Şampiyonası Elemeleri,0,1,Dış Saha,Azerbaycan,Bakü,Guus Hiddink,21,102,M,0
+478,2010-11-17,Hollanda,UEFA,Özel Maç,0,1,Dış Saha,Hollanda,Amsterdam,Guus Hiddink,29,2,M,0
+479,2011-02-09,Güney Kore,AFC,Özel Maç,0,0,İç Saha,Türkiye,Trabzon,Guus Hiddink,31,32,B,1
+480,2011-03-29,Avusturya,UEFA,Avrupa Şampiyonası Elemeleri,2,0,İç Saha,Türkiye,İstanbul,Guus Hiddink,32,61,G,3
+481,2011-06-03,Belçika,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Belçika,Brüksel,Guus Hiddink,30,37,B,1
+482,2011-08-10,Estonya,UEFA,Özel Maç,3,0,İç Saha,Türkiye,İstanbul,Guus Hiddink,24,79,G,3
+483,2011-09-02,Kazakistan,UEFA,Avrupa Şampiyonası Elemeleri,2,1,İç Saha,Türkiye,İstanbul,Guus Hiddink,24,126,G,3
+484,2011-09-06,Avusturya,UEFA,Avrupa Şampiyonası Elemeleri,0,0,Dış Saha,Avusturya,Viyana,Guus Hiddink,24,68,B,1
+485,2011-10-07,Almanya,UEFA,Avrupa Şampiyonası Elemeleri,1,3,İç Saha,Türkiye,İstanbul,Guus Hiddink,27,3,M,0
+486,2011-10-11,Azerbaycan,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,İstanbul,Guus Hiddink,27,97,G,3
+487,2011-11-11,Hırvatistan,UEFA,Avrupa Şampiyonası Play Off,0,3,İç Saha,Türkiye,İstanbul,Guus Hiddink,26,12,M,0
+488,2011-11-15,Hırvatistan,UEFA,Avrupa Şampiyonası Play Off,0,0,Dış Saha,Hırvatistan,Zagreb,Guus Hiddink,26,12,B,1
+489,2012-02-29,Slovakya,UEFA,Özel Maç,1,2,İç Saha,Türkiye,Bursa,Abdullah Avcı,25,38,M,0
+490,2012-05-24,Gürcistan,UEFA,Özel Maç,3,1,Diğer Ülke,Avusturya,Salzburg,Abdullah Avcı,33,95,G,3
+491,2012-05-26,Finlandiya,UEFA,Özel Maç,2,3,Diğer Ülke,Avusturya,Salzburg,Abdullah Avcı,33,79,M,0
+492,2012-05-29,Bulgaristan,UEFA,Özel Maç,2,0,İç Saha,Avusturya,Salzburg,Abdullah Avcı,33,96,G,3
+493,2012-06-02,Portekiz,UEFA,Özel Maç,3,1,Dış Saha,Portekiz,Lizbon,Abdullah Avcı,33,5,G,3
+494,2012-06-05,Ukrayna,UEFA,Özel Maç,2,0,İç Saha,Almanya,Ingolstadt,Abdullah Avcı,33,50,G,3
+495,2012-08-15,Avusturya,UEFA,Özel Maç,0,2,Dış Saha,Avusturya,Viyana,Abdullah Avcı,30,60,M,0
+496,2012-09-07,Hollanda,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,Hollanda,Amsterdam,Abdullah Avcı,35,8,M,0
+497,2012-09-11,Estonya,UEFA,Dünya Kupası Elemeleri,3,0,İç Saha,Türkiye,İstanbul,Abdullah Avcı,35,55,G,3
+498,2012-10-12,Romanya,UEFA,Dünya Kupası Elemeleri,0,1,İç Saha,Türkiye,İstanbul,Abdullah Avcı,36,46,M,0
+499,2012-10-16,Macaristan,UEFA,Dünya Kupası Elemeleri,1,3,Dış Saha,Macaristan,Budapeşte,Abdullah Avcı,36,49,M,0
+500,2012-11-14,Danimarka,UEFA,Özel Maç,1,1,İç Saha,Türkiye,İstanbul,Abdullah Avcı,38,22,B,1
+501,2013-02-06,Çek Cumhuriyeti,UEFA,Özel Maç,0,2,İç Saha,Türkiye,Manisa,Abdullah Avcı,40,29,M,0
+502,2013-03-22,Andorra,UEFA,Dünya Kupası Elemeleri,2,0,Dış Saha,Andorra,Andorra,Abdullah Avcı,45,204,G,3
+503,2013-03-26,Macaristan,UEFA,Dünya Kupası Elemeleri,1,1,İç Saha,Türkiye,İstanbul,Abdullah Avcı,45,32,B,1
+504,2013-05-28,Letonya,UEFA,Özel Maç,3,3,İç Saha,Almanya,Duisburg,Abdullah Avcı,44,110,B,1
+505,2013-05-31,Slovenya,UEFA,Özel Maç,0,2,İç Saha,Almanya,Bielefeld,Abdullah Avcı,44,55,M,0
+506,2013-08-14,Gana,CAF,Özel Maç,2,2,İç Saha,Türkiye,İstanbul,Abdullah Avcı,58,24,B,1
+507,2013-09-06,Andorra,UEFA,Dünya Kupası Elemeleri,5,0,İç Saha,Türkiye,Kayseri,Fatih Terim,58,205,G,3
+508,2013-09-10,Romanya,UEFA,Dünya Kupası Elemeleri,2,0,Dış Saha,Romanya,Bükreş,Fatih Terim,58,33,G,3
+509,2013-10-11,Estonya,UEFA,Dünya Kupası Elemeleri,2,0,Dış Saha,İspanya,Tallinn,Fatih Terim,49,88,G,3
+510,2013-10-15,Hollanda,UEFA,Dünya Kupası Elemeleri,0,2,İç Saha,Türkiye,İstanbul,Fatih Terim,49,9,M,0
+511,2013-11-15,Kuzey İrlanda,UEFA,Özel Maç,1,0,İç Saha,Türkiye,Adana,Fatih Terim,40,90,G,3
+512,2013-11-19,Belarus,UEFA,Özel Maç,2,1,İç Saha,Türkiye,Mersin,Fatih Terim,40,83,G,3
+513,2014-03-05,İsveç,UEFA,Özel Maç,2,1,İç Saha,Türkiye,Ankara,Fatih Terim,42,25,G,3
+514,2014-05-25,İrlanda,UEFA,Özel Maç,2,1,Dış Saha,İrlanda,Dublin,Fatih Terim,39,66,G,3
+515,2014-05-29,Honduras,CONCACAF,Özel Maç,2,0,Diğer Ülke,ABD,Washington,Fatih Terim,39,30,G,3
+516,2014-06-01,ABD,CONCACAF,Özel Maç,1,2,Dış Saha,ABD,Harrison,Fatih Terim,39,14,M,0
+517,2014-09-03,Danimarka,UEFA,Özel Maç,2,1,Dış Saha,Danimarka,Odense,Fatih Terim,32,26,G,3
+518,2014-09-09,İzlanda,UEFA,Avrupa Şampiyonası Elemeleri,0,3,Dış Saha,İzlanda,Reykjavík,Fatih Terim,32,46,M,0
+519,2014-10-10,Çek Cumhuriyeti,UEFA,Avrupa Şampiyonası Elemeleri,1,2,İç Saha,Türkiye,İstanbul,Fatih Terim,38,28,M,0
+520,2014-10-13,Letonya,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Letonya,Riga,Fatih Terim,38,99,B,1
+521,2014-11-12,Brezilya,CONMEBOL,Özel Maç,0,4,İç Saha,Türkiye,İstanbul,Fatih Terim,46,6,M,0
+522,2014-11-16,Kazakistan,UEFA,Avrupa Şampiyonası Elemeleri,3,1,İç Saha,Türkiye,İstanbul,Fatih Terim,46,132,G,3
+523,2015-03-28,Hollanda,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Hollanda,Amsterdam,Fatih Terim,56,5,B,1
+524,2015-03-31,Lüksemburg,UEFA,Özel Maç,2,1,Dış Saha,Lüksemburg,Lüksemburg,Fatih Terim,56,136,G,3
+525,2015-06-08,Bulgaristan,UEFA,Özel Maç,4,0,İç Saha,Türkiye,İstanbul,Fatih Terim,57,62,G,3
+526,2015-06-12,Kazakistan,UEFA,Avrupa Şampiyonası Elemeleri,1,0,Dış Saha,Kazakistan,Almatı,Fatih Terim,57,133,G,3
+527,2015-09-03,Letonya,UEFA,Avrupa Şampiyonası Elemeleri,1,1,İç Saha,Türkiye,Konya,Fatih Terim,46,90,B,1
+528,2015-09-06,Hollanda,UEFA,Avrupa Şampiyonası Elemeleri,3,0,İç Saha,Türkiye,Konya,Fatih Terim,46,12,G,3
+529,2015-10-10,Çek Cumhuriyeti,UEFA,Avrupa Şampiyonası Elemeleri,2,0,Dış Saha,Çek Cumhuriyeti,Prag,Fatih Terim,37,15,G,3
+530,2015-10-13,İzlanda,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,Konya,Fatih Terim,37,23,G,3
+531,2015-11-13,Katar,AFC,Özel Maç,2,1,Dış Saha,Katar,Doha,Fatih Terim,18,85,G,3
+532,2015-11-17,Yunanistan,UEFA,Özel Maç,3,0,İç Saha,Türkiye,İstanbul,Fatih Terim,18,37,G,3
+533,2016-03-24,İsveç,UEFA,Özel Maç,2,1,İç Saha,Türkiye,Antalya,Fatih Terim,20,34,G,3
+534,2016-03-29,Avusturya,UEFA,Özel Maç,2,1,Dış Saha,Avusturya,Viyana,Fatih Terim,20,10,G,3
+535,2016-05-22,İngiltere,UEFA,Özel Maç,1,2,Dış Saha,İngiltere,Manchester,Fatih Terim,13,10,M,0
+536,2016-05-29,Karadağ,UEFA,Özel Maç,1,0,İç Saha,Türkiye,Antalya,Fatih Terim,13,94,G,3
+537,2016-06-05,Slovenya,UEFA,Özel Maç,1,0,Dış Saha,Slovenya,Ljubljana,Fatih Terim,18,57,G,3
+538,2016-06-12,Hırvatistan,UEFA,Avrupa Şampiyonası Finalleri,0,1,Şampiyona Ülkesi,Fransa,Paris,Fatih Terim,18,27,M,0
+539,2016-06-17,İspanya,UEFA,Avrupa Şampiyonası Finalleri,0,3,Şampiyona Ülkesi,Fransa,Nice,Fatih Terim,18,6,M,0
+540,2016-06-21,Çek Cumhuriyeti,UEFA,Avrupa Şampiyonası Finalleri,2,0,Şampiyona Ülkesi,Fransa,Lens,Fatih Terim,18,30,G,3
+541,2016-08-31,Rusya,UEFA,Özel Maç,0,0,İç Saha,Türkiye,Antalya,Fatih Terim,19,38,B,1
+542,2016-09-05,Hırvatistan,UEFA,Dünya Kupası Elemeleri,1,1,Dış Saha,Hırvatistan,Zagreb,Fatih Terim,19,15,B,1
+543,2016-10-06,Ukrayna,UEFA,Dünya Kupası Elemeleri,2,2,İç Saha,Türkiye,Konya,Fatih Terim,21,29,B,1
+544,2016-10-09,İzlanda,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,İzlanda,Reykjavík,Fatih Terim,25,21,M,0
+545,2016-11-12,Kosova,UEFA,Dünya Kupası Elemeleri,2,0,İç Saha,Türkiye,Antalya,Fatih Terim,25,164,G,3
+546,2017-03-24,Finlandiya,UEFA,Dünya Kupası Elemeleri,2,0,İç Saha,Türkiye,Antalya,Fatih Terim,26,99,G,3
+547,2017-03-27,Moldova,UEFA,Özel Maç,3,1,İç Saha,Türkiye,Eskişehir,Fatih Terim,26,162,G,3
+548,2017-06-05,Kuzey Makedonya,UEFA,Özel Maç,0,0,Dış Saha,Kuzey Makedonya,Üsküp,Fatih Terim,25,136,B,1
+549,2017-06-11,Kosova,UEFA,Dünya Kupası Elemeleri,4,1,Dış Saha,Kosova,İşkodra,Fatih Terim,25,173,G,3
+550,2017-09-02,Ukrayna,UEFA,Dünya Kupası Elemeleri,0,2,Dış Saha,Ukrayna,Harkiv,Mircea Lucescu,33,27,M,0
+551,2017-09-05,Hırvatistan,UEFA,Dünya Kupası Elemeleri,1,0,İç Saha,Türkiye,Eskişehir,Mircea Lucescu,33,16,G,3
+552,2017-10-06,İzlanda,UEFA,Dünya Kupası Elemeleri,0,3,İç Saha,Türkiye,Eskişehir,Mircea Lucescu,27,22,M,0
+553,2017-10-09,Finlandiya,UEFA,Dünya Kupası Elemeleri,2,2,Dış Saha,Finlandiya,Turku,Mircea Lucescu,27,87,B,1
+554,2017-11-09,Romanya,UEFA,Özel Maç,0,2,Dış Saha,Romanya,Cluj,Mircea Lucescu,33,45,M,0
+555,2017-11-13,Arnavutluk,UEFA,Özel Maç,2,3,İç Saha,Türkiye,Antalya,Mircea Lucescu,33,71,M,0
+556,2018-03-23,İrlanda,UEFA,Özel Maç,1,0,İç Saha,Türkiye,Antalya,Mircea Lucescu,38,31,G,3
+557,2018-03-27,Karadağ,UEFA,Özel Maç,2,2,Dış Saha,Karadağ,Podgorica,Mircea Lucescu,38,46,B,1
+558,2018-05-28,İran,AFC,Özel Maç,2,1,İç Saha,Türkiye,İstanbul,Mircea Lucescu,37,36,G,3
+559,2018-06-01,Tunus,CAF,Özel Maç,2,2,Diğer Ülke,İsviçre,Cenevre,Mircea Lucescu,37,14,B,1
+560,2018-06-05,Rusya,UEFA,Özel Maç,1,1,Dış Saha,Rusya,Moskova,Mircea Lucescu,37,66,B,1
+561,2018-09-07,Rusya,UEFA,UEFA Uluslar Ligi,1,2,İç Saha,Türkiye,Trabzon,Mircea Lucescu,38,49,M,0
+562,2018-09-10,İsveç,UEFA,UEFA Uluslar Ligi,3,2,Dış Saha,İsveç,Solna,Mircea Lucescu,38,13,G,3
+563,2018-10-11,Bosna-Hersek,UEFA,Özel Maç,0,0,İç Saha,Türkiye,Rize,Mircea Lucescu,38,34,B,1
+564,2018-10-14,Rusya,UEFA,UEFA Uluslar Ligi,0,2,Dış Saha,Rusya,Soçi,Mircea Lucescu,38,46,M,0
+565,2018-11-17,İsveç,UEFA,UEFA Uluslar Ligi,0,1,İç Saha,Türkiye,Konya,Mircea Lucescu,38,17,M,0
+566,2018-11-20,Ukrayna,UEFA,Özel Maç,0,0,İç Saha,Türkiye,Antalya,Mircea Lucescu,38,27,B,1
+567,2019-03-22,Arnavutluk,UEFA,Avrupa Şampiyonası Elemeleri,2,0,Dış Saha,Arnavutluk,İşkodra,Şenol Güneş,41,61,G,3
+568,2019-03-25,Moldova,UEFA,Avrupa Şampiyonası Elemeleri,4,0,İç Saha,Türkiye,Eskişehir,Şenol Güneş,41,170,G,3
+569,2019-05-30,Yunanistan,UEFA,Özel Maç,2,1,İç Saha,Türkiye,Antalya,Şenol Güneş,39,43,G,3
+570,2019-06-02,Özbekistan,AFC,Özel Maç,2,0,İç Saha,Türkiye,Alanya,Şenol Güneş,39,85,G,3
+571,2019-06-08,Fransa,UEFA,Avrupa Şampiyonası Elemeleri,2,0,İç Saha,Türkiye,Konya,Şenol Güneş,39,2,G,3
+572,2019-06-11,İzlanda,UEFA,Avrupa Şampiyonası Elemeleri,1,2,Dış Saha,İzlanda,Reykjavík,Şenol Güneş,39,40,M,0
+573,2019-09-07,Andorra,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,İstanbul,Şenol Güneş,37,136,G,3
+574,2019-09-10,Moldova,UEFA,Avrupa Şampiyonası Elemeleri,4,0,Dış Saha,Moldova,Kişinev,Şenol Güneş,37,171,G,3
+575,2019-10-11,Arnavutluk,UEFA,Avrupa Şampiyonası Elemeleri,1,0,İç Saha,Türkiye,İstanbul,Şenol Güneş,36,64,G,3
+576,2019-10-14,Fransa,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Fransa,Saint-Denis,Şenol Güneş,36,2,B,1
+577,2019-11-14,İzlanda,UEFA,Avrupa Şampiyonası Elemeleri,0,0,İç Saha,Türkiye,İstanbul,Şenol Güneş,32,40,B,1
+578,2019-11-17,Andorra,UEFA,Avrupa Şampiyonası Elemeleri,2,0,Dış Saha,Andorra,Andorra,Şenol Güneş,32,136,G,3
+579,2020-09-03,Macaristan,UEFA,UEFA Uluslar Ligi,0,1,İç Saha,Türkiye,Sivas,Şenol Güneş,29,52,M,0
+580,2020-09-06,Sırbistan,UEFA,UEFA Uluslar Ligi,0,0,İç Saha,Sırbistan,Belgrad,Şenol Güneş,29,29,B,1
+581,2020-10-07,Almanya,UEFA,Özel Maç,3,3,Dış Saha,Almanya,Köln,Şenol Güneş,32,14,B,1
+582,2020-10-11,Rusya,UEFA,UEFA Uluslar Ligi,1,1,Dış Saha,Rusya,Moskova,Şenol Güneş,32,32,B,1
+583,2020-10-14,Sırbistan,UEFA,UEFA Uluslar Ligi,2,2,İç Saha,Türkiye,İstanbul,Şenol Güneş,32,31,B,1
+584,2020-11-11,Hırvatistan,UEFA,Özel Maç,3,3,İç Saha,Türkiye,İstanbul,Şenol Güneş,33,9,B,1
+585,2020-11-15,Rusya,UEFA,UEFA Uluslar Ligi,3,2,İç Saha,Türkiye,İstanbul,Şenol Güneş,33,34,G,3
+586,2020-11-18,Macaristan,UEFA,UEFA Uluslar Ligi,0,2,Dış Saha,Macaristan,Budapeşte,Şenol Güneş,33,47,M,0
+587,2021-03-24,Hollanda,UEFA,Dünya Kupası Elemeleri,4,2,İç Saha,Türkiye,İstanbul,Şenol Güneş,32,14,G,3
+588,2021-03-27,Norveç,UEFA,Dünya Kupası Elemeleri,3,0,Dış Saha,İspanya,Málaga,Şenol Güneş,32,44,G,3
+589,2021-03-30,Letonya,UEFA,Dünya Kupası Elemeleri,3,3,İç Saha,Türkiye,İstanbul,Şenol Güneş,32,136,B,1
+590,2021-05-27,Azerbaycan,UEFA,Özel Maç,2,1,İç Saha,Türkiye,Alanya,Şenol Güneş,29,110,G,3
+591,2021-05-31,Gine,CAF,Özel Maç,0,0,İç Saha,Türkiye,Antalya,Şenol Güneş,29,72,B,1
+592,2021-06-03,Moldova,UEFA,Özel Maç,2,0,Diğer Ülke,Almanya,Paderborn,Şenol Güneş,29,177,G,3
+593,2021-06-11,İtalya,UEFA,Avrupa Şampiyonası Finalleri,0,3,Şampiyona Ülkesi,İtalya,Roma,Şenol Güneş,29,7,M,0
+594,2021-06-16,Galler,UEFA,Avrupa Şampiyonası Finalleri,0,2,Şampiyona Ülkesi,Azerbaycan,Bakü,Şenol Güneş,29,17,M,0
+595,2021-06-20,İsviçre,UEFA,Avrupa Şampiyonası Finalleri,1,3,Şampiyona Ülkesi,Azerbaycan,Bakü,Şenol Güneş,29,13,M,0
+596,2021-09-01,Karadağ,UEFA,Dünya Kupası Elemeleri,2,2,İç Saha,Türkiye,İstanbul,Şenol Güneş,39,67,B,1
+597,2021-09-04,Cebelitarık,UEFA,Dünya Kupası Elemeleri,3,0,Dış Saha,Cebelitarık,Cebelitarık,Şenol Güneş,39,194,G,3
+598,2021-09-07,Hollanda,UEFA,Dünya Kupası Elemeleri,1,6,Dış Saha,Hollanda,Amsterdam,Şenol Güneş,39,12,M,0
+599,2021-10-08,Norveç,UEFA,Dünya Kupası Elemeleri,1,1,İç Saha,Türkiye,İstanbul,Stefan Kuntz,41,39,B,1
+600,2021-10-11,Letonya,UEFA,Dünya Kupası Elemeleri,2,1,Dış Saha,Letonya,Riga,Stefan Kuntz,41,135,G,3
+601,2021-11-13,Cebelitarık,UEFA,Dünya Kupası Elemeleri,6,0,İç Saha,Türkiye,İstanbul,Stefan Kuntz,39,198,G,3
+602,2021-11-16,Karadağ,UEFA,Dünya Kupası Elemeleri,2,1,Dış Saha,Karadağ,Podgorica,Stefan Kuntz,39,73,G,3
+603,2022-03-24,Portekiz,UEFA,Dünya Kupası Elemeleri,1,3,Dış Saha,Portekiz,Porto,Stefan Kuntz,39,8,M,0
+604,2022-03-29,İtalya,UEFA,Özel Maç,2,3,İç Saha,Türkiye,Konya,Stefan Kuntz,39,6,M,0
+605,2022-06-04,Faroe Adaları,UEFA,UEFA Uluslar Ligi,4,0,İç Saha,Türkiye,İstanbul,Stefan Kuntz,43,124,G,3
+606,2022-06-07,Litvanya,UEFA,UEFA Uluslar Ligi,6,0,Dış Saha,Litvanya,Vilnius,Stefan Kuntz,43,138,G,3
+607,2022-06-11,Lüksemburg,UEFA,UEFA Uluslar Ligi,2,0,Dış Saha,Lüksemburg,Lüksemburg,Stefan Kuntz,43,94,G,3
+608,2022-06-14,Litvanya,UEFA,UEFA Uluslar Ligi,2,0,İç Saha,Türkiye,İzmir,Stefan Kuntz,43,138,G,3
+609,2022-09-22,Lüksemburg,UEFA,UEFA Uluslar Ligi,3,3,İç Saha,Türkiye,İstanbul,Stefan Kuntz,42,93,B,1
+610,2022-09-25,Faroe Adaları,UEFA,UEFA Uluslar Ligi,1,2,Dış Saha,Faroe Adaları,Tórshavn,Stefan Kuntz,42,125,M,0
+611,2022-11-16,İskoçya,UEFA,Özel Maç,2,1,İç Saha,Türkiye,Diyarbakır,Stefan Kuntz,45,40,G,3
+612,2022-11-19,Çek Cumhuriyeti,UEFA,Özel Maç,2,1,İç Saha,Türkiye,Gaziantep,Stefan Kuntz,45,35,G,3
+613,2023-03-25,Ermenistan,UEFA,Avrupa Şampiyonası Elemeleri,2,1,Dış Saha,Ermenistan,Erivan,Stefan Kuntz,44,95,G,3
+614,2023-03-28,Hırvatistan,UEFA,Avrupa Şampiyonası Elemeleri,0,2,İç Saha,Türkiye,Bursa,Stefan Kuntz,44,7,M,0
+615,2023-06-16,Letonya,UEFA,Avrupa Şampiyonası Elemeleri,3,2,Dış Saha,Letonya,Riga,Stefan Kuntz,43,132,G,3
+616,2023-06-19,Galler,UEFA,Avrupa Şampiyonası Elemeleri,2,0,İç Saha,Türkiye,Samsun,Stefan Kuntz,43,26,G,3
+617,2023-09-08,Ermenistan,UEFA,Avrupa Şampiyonası Elemeleri,1,1,İç Saha,Türkiye,Eskişehir,Stefan Kuntz,41,90,B,1
+618,2023-09-12,Japonya,AFC,Özel Maç,2,4,Diğer Ülke,Belçika,Genk,Stefan Kuntz,41,20,M,0
+619,2023-10-12,Hırvatistan,UEFA,Avrupa Şampiyonası Elemeleri,1,0,Dış Saha,Hırvatistan,Osijek,Vincenzo Montella,42,6,G,3
+620,2023-10-15,Letonya,UEFA,Avrupa Şampiyonası Elemeleri,4,0,İç Saha,Türkiye,Konya,Vincenzo Montella,42,136,G,3
+621,2023-11-18,Almanya,UEFA,Özel Maç,3,2,Dış Saha,Almanya,Berlin,Vincenzo Montella,38,16,G,3
+622,2023-11-21,Galler,UEFA,Avrupa Şampiyonası Elemeleri,1,1,Dış Saha,Galler,Cardiff,Vincenzo Montella,38,28,B,1
+623,2024-03-22,Macaristan,UEFA,Özel Maç,0,1,Dış Saha,Macaristan,Budapeşte,Vincenzo Montella,35,27,M,0
+624,2024-03-26,Avusturya,UEFA,Özel Maç,1,6,Dış Saha,Avusturya,Viyana,Vincenzo Montella,35,25,M,0
+625,2024-06-04,İtalya,UEFA,Özel Maç,0,0,Dış Saha,İtalya,Bologna,Vincenzo Montella,40,9,B,1
+626,2024-06-10,Polonya,UEFA,Özel Maç,1,2,Dış Saha,Polonya,Varşova,Vincenzo Montella,40,28,M,0
+627,2024-06-18,Gürcistan,UEFA,Avrupa Şampiyonası Finalleri,3,1,Şampiyona Ülkesi,Almanya,Dortmund,Vincenzo Montella,40,75,G,3
+628,2024-06-22,Portekiz,UEFA,Avrupa Şampiyonası Finalleri,0,3,Şampiyona Ülkesi,Almanya,Dortmund,Vincenzo Montella,42,6,M,0
+629,2024-06-26,Çek Cumhuriyeti,UEFA,Avrupa Şampiyonası Finalleri,2,1,Şampiyona Ülkesi,Almanya,Hamburg,Vincenzo Montella,42,34,G,3
+630,2024-07-02,Avusturya,UEFA,Avrupa Şampiyonası Finalleri,2,1,Şampiyona Ülkesi,Almanya,Leipzig,Vincenzo Montella,42,25,G,3
+631,2024-07-06,Hollanda,UEFA,Avrupa Şampiyonası Finalleri,1,2,Şampiyona Ülkesi,Almanya,Berlin,Vincenzo Montella,42,7,M,0
+632,2024-09-06,Galler,UEFA,UEFA Uluslar Ligi,0,0,Dış Saha,Galler,Cardiff,Vincenzo Montella,26,30,B,1
+633,2024-09-09,İzlanda,UEFA,UEFA Uluslar Ligi,3,1,İç Saha,Türkiye,İzmir,Vincenzo Montella,26,71,G,3
+634,2024-10-11,Karadağ,UEFA,UEFA Uluslar Ligi,1,0,İç Saha,Türkiye,Samsun,Vincenzo Montella,26,74,G,3
+635,2024-10-14,İzlanda,UEFA,UEFA Uluslar Ligi,4,2,Dış Saha,İzlanda,Reykjavik,Vincenzo Montella,26,71,G,3
